@@ -1,0 +1,11 @@
+START HERE - FINAL (21 Dec 2026)
+
+Open this file to present:
+05_final_csv_project/project2.pbix
+
+This is the final glossy 5-page dashboard saved and verified on 20 Dec evening.
+On your PC it is: C:\Food_Beverage_Intelligence\05_final_csv_project\project2.pbix
+In Power BI Desktop edit mode, use Ctrl+click on the sidebar navigator to move between pages.
+
+Data: genuine HCES 2023-24 stratified sample - 99,673 fact rows, 1,794 households, 7,609 members.
+Do not use any older ZIP / older .pbix - they contain pre-final designs.

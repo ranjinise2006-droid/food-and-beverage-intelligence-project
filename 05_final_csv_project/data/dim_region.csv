@@ -1,0 +1,1290 @@
+region_key,country,state,state_name,district,district_name,nss_region,sector
+1,India,1,Jammu & Kashmir,1,Kupwara,13,rural
+2,India,1,Jammu & Kashmir,1,Kupwara,13,urban
+3,India,1,Jammu & Kashmir,2,Badgam,13,rural
+4,India,1,Jammu & Kashmir,2,Badgam,13,urban
+5,India,1,Jammu & Kashmir,5,Punch,12,rural
+6,India,1,Jammu & Kashmir,5,Punch,12,urban
+7,India,1,Jammu & Kashmir,6,Rajouri,12,rural
+8,India,1,Jammu & Kashmir,6,Rajouri,12,urban
+9,India,1,Jammu & Kashmir,7,Kathua,11,rural
+10,India,1,Jammu & Kashmir,8,Baramula,13,rural
+11,India,1,Jammu & Kashmir,8,Baramula,13,urban
+12,India,1,Jammu & Kashmir,9,Bandipore,13,rural
+13,India,1,Jammu & Kashmir,9,Bandipore,13,urban
+14,India,1,Jammu & Kashmir,10,Srinagar,13,rural
+15,India,1,Jammu & Kashmir,10,Srinagar,13,urban
+16,India,1,Jammu & Kashmir,11,Ganderbal,13,rural
+17,India,1,Jammu & Kashmir,11,Ganderbal,13,urban
+18,India,1,Jammu & Kashmir,12,Pulwama,13,rural
+19,India,1,Jammu & Kashmir,12,Pulwama,13,urban
+20,India,1,Jammu & Kashmir,14,Anantnag,13,rural
+21,India,1,Jammu & Kashmir,14,Anantnag,13,urban
+22,India,1,Jammu & Kashmir,15,Kulgam,13,rural
+23,India,1,Jammu & Kashmir,15,Kulgam,13,urban
+24,India,1,Jammu & Kashmir,16,Doda,12,rural
+25,India,1,Jammu & Kashmir,17,Ramban,12,rural
+26,India,1,Jammu & Kashmir,18,Kishtwar,12,rural
+27,India,1,Jammu & Kashmir,19,Udhampur,12,rural
+28,India,1,Jammu & Kashmir,19,Udhampur,12,urban
+29,India,1,Jammu & Kashmir,20,Reasi,12,rural
+30,India,1,Jammu & Kashmir,20,Reasi,12,urban
+31,India,1,Jammu & Kashmir,21,Jammu,11,rural
+32,India,1,Jammu & Kashmir,21,Jammu,11,urban
+33,India,1,Jammu & Kashmir,22,Samba,11,rural
+34,India,1,Jammu & Kashmir,22,Samba,11,urban
+35,India,2,Himachal Pradesh,1,Chamba,22,rural
+36,India,2,Himachal Pradesh,1,Chamba,22,urban
+37,India,2,Himachal Pradesh,2,Kangra,21,rural
+38,India,2,Himachal Pradesh,2,Kangra,21,urban
+39,India,2,Himachal Pradesh,3,Lahul&Spiti,22,rural
+40,India,2,Himachal Pradesh,4,Kullu,21,rural
+41,India,2,Himachal Pradesh,4,Kullu,21,urban
+42,India,2,Himachal Pradesh,5,Mandi,21,rural
+43,India,2,Himachal Pradesh,5,Mandi,21,urban
+44,India,2,Himachal Pradesh,6,Hamirpur,21,rural
+45,India,2,Himachal Pradesh,6,Hamirpur,21,urban
+46,India,2,Himachal Pradesh,7,Una,21,rural
+47,India,2,Himachal Pradesh,7,Una,21,urban
+48,India,2,Himachal Pradesh,8,Bilaspur,22,rural
+49,India,2,Himachal Pradesh,9,Solan,22,rural
+50,India,2,Himachal Pradesh,9,Solan,22,urban
+51,India,2,Himachal Pradesh,10,Sirmaur,22,rural
+52,India,2,Himachal Pradesh,10,Sirmaur,22,urban
+53,India,2,Himachal Pradesh,11,Shimla,22,rural
+54,India,2,Himachal Pradesh,11,Shimla,22,urban
+55,India,2,Himachal Pradesh,12,Kinnaur,22,rural
+56,India,3,Punjab,1,Gurdaspur,31,rural
+57,India,3,Punjab,1,Gurdaspur,31,urban
+58,India,3,Punjab,2,Kapurthala,31,rural
+59,India,3,Punjab,2,Kapurthala,31,urban
+60,India,3,Punjab,3,Jalandhar,31,rural
+61,India,3,Punjab,3,Jalandhar,31,urban
+62,India,3,Punjab,4,Hoshiarpur,31,rural
+63,India,3,Punjab,4,Hoshiarpur,31,urban
+64,India,3,Punjab,5,ShahidBhagat,31,rural
+65,India,3,Punjab,5,ShahidBhagat,31,urban
+66,India,3,Punjab,6,Fatehgarh Sahib,32,rural
+67,India,3,Punjab,6,Fatehgarh Sahib,32,urban
+68,India,3,Punjab,7,Ludhiana,32,rural
+69,India,3,Punjab,7,Ludhiana,32,urban
+70,India,3,Punjab,8,Moga,32,rural
+71,India,3,Punjab,8,Moga,32,urban
+72,India,3,Punjab,9,Firozpur,32,rural
+73,India,3,Punjab,9,Firozpur,32,urban
+74,India,3,Punjab,10,Muktsar,32,rural
+75,India,3,Punjab,10,Muktsar,32,urban
+76,India,3,Punjab,11,Faridkot,32,rural
+77,India,3,Punjab,12,Bathinda,32,rural
+78,India,3,Punjab,12,Bathinda,32,urban
+79,India,3,Punjab,13,Mansa,32,rural
+80,India,3,Punjab,13,Mansa,32,urban
+81,India,3,Punjab,14,Patiala,32,rural
+82,India,3,Punjab,14,Patiala,32,urban
+83,India,3,Punjab,15,Amritsar,31,rural
+84,India,3,Punjab,15,Amritsar,31,urban
+85,India,3,Punjab,16,Tarn Taran,31,rural
+86,India,3,Punjab,16,Tarn Taran,31,urban
+87,India,3,Punjab,17,Rupnagar,31,rural
+88,India,3,Punjab,17,Rupnagar,31,urban
+89,India,3,Punjab,18,SahibzadaAjit Singh Nagar,31,rural
+90,India,3,Punjab,18,SahibzadaAjit Singh Nagar,31,urban
+91,India,3,Punjab,19,Sangrur,32,rural
+92,India,3,Punjab,19,Sangrur,32,urban
+93,India,3,Punjab,20,Barnala,32,rural
+94,India,3,Punjab,20,Barnala,32,urban
+95,India,3,Punjab,21,21,31,rural
+96,India,3,Punjab,21,21,31,urban
+97,India,3,Punjab,22,22,32,rural
+98,India,3,Punjab,22,22,32,urban
+99,India,4,Chandigarh,1,Chandigarh District,41,rural
+100,India,4,Chandigarh,1,Chandigarh District,41,urban
+101,India,5,Uttarakhand,1,Uttarkashi,51,rural
+102,India,5,Uttarakhand,2,Chamoli,51,rural
+103,India,5,Uttarakhand,3,Rudraprayag,51,rural
+104,India,5,Uttarakhand,4,TehriGarhwal,51,rural
+105,India,5,Uttarakhand,4,TehriGarhwal,51,urban
+106,India,5,Uttarakhand,5,Dehradun,51,rural
+107,India,5,Uttarakhand,5,Dehradun,51,urban
+108,India,5,Uttarakhand,6,Garhwal,51,rural
+109,India,5,Uttarakhand,6,Garhwal,51,urban
+110,India,5,Uttarakhand,7,Pithoragarh,51,rural
+111,India,5,Uttarakhand,7,Pithoragarh,51,urban
+112,India,5,Uttarakhand,8,Pithoragarh,51,rural
+113,India,5,Uttarakhand,9,Almora,51,rural
+114,India,5,Uttarakhand,9,Almora,51,urban
+115,India,5,Uttarakhand,10,Champawat,51,rural
+116,India,5,Uttarakhand,11,Nainital,51,rural
+117,India,5,Uttarakhand,11,Nainital,51,urban
+118,India,5,Uttarakhand,12,Udham Singh Nagar,51,rural
+119,India,5,Uttarakhand,12,Udham Singh Nagar,51,urban
+120,India,5,Uttarakhand,13,Haridwar,51,rural
+121,India,5,Uttarakhand,13,Haridwar,51,urban
+122,India,6,Haryana,1,Panchkula,61,urban
+123,India,6,Haryana,2,Ambala,61,rural
+124,India,6,Haryana,2,Ambala,61,urban
+125,India,6,Haryana,3,Yamunanagar,61,rural
+126,India,6,Haryana,3,Yamunanagar,61,urban
+127,India,6,Haryana,4,Kurukshetra,61,rural
+128,India,6,Haryana,4,Kurukshetra,61,urban
+129,India,6,Haryana,5,Kaithal,61,rural
+130,India,6,Haryana,6,Karnal,61,rural
+131,India,6,Haryana,6,Karnal,61,urban
+132,India,6,Haryana,7,Panipat,61,rural
+133,India,6,Haryana,7,Panipat,61,urban
+134,India,6,Haryana,8,Sonipat,61,rural
+135,India,6,Haryana,8,Sonipat,61,urban
+136,India,6,Haryana,9,Jind,62,rural
+137,India,6,Haryana,9,Jind,62,urban
+138,India,6,Haryana,10,Fatehabad,62,rural
+139,India,6,Haryana,11,Sirsa,62,rural
+140,India,6,Haryana,11,Sirsa,62,urban
+141,India,6,Haryana,12,Hisar,62,rural
+142,India,6,Haryana,12,Hisar,62,urban
+143,India,6,Haryana,13,Bhiwani,62,rural
+144,India,6,Haryana,13,Bhiwani,62,urban
+145,India,6,Haryana,14,Rohtak,61,rural
+146,India,6,Haryana,14,Rohtak,61,urban
+147,India,6,Haryana,15,Jhajjar,61,rural
+148,India,6,Haryana,15,Jhajjar,61,urban
+149,India,6,Haryana,16,Mahendragarh,62,rural
+150,India,6,Haryana,16,Mahendragarh,62,urban
+151,India,6,Haryana,17,Rewari,62,rural
+152,India,6,Haryana,17,Rewari,62,urban
+153,India,6,Haryana,18,Gurgaon,61,rural
+154,India,6,Haryana,18,Gurgaon,61,urban
+155,India,6,Haryana,19,Mewat,61,rural
+156,India,6,Haryana,19,Mewat,61,urban
+157,India,6,Haryana,20,Faridabad,61,rural
+158,India,6,Haryana,20,Faridabad,61,urban
+159,India,6,Haryana,21,Palwal,61,rural
+160,India,7,Delhi,1,North West,71,rural
+161,India,7,Delhi,1,North West,71,urban
+162,India,7,Delhi,2,North,71,rural
+163,India,7,Delhi,2,North,71,urban
+164,India,7,Delhi,3,North East,71,rural
+165,India,7,Delhi,3,North East,71,urban
+166,India,7,Delhi,4,East,71,urban
+167,India,7,Delhi,5,New Delhi,71,urban
+168,India,7,Delhi,6,Central,71,urban
+169,India,7,Delhi,7,West,71,urban
+170,India,7,Delhi,8,South West,71,rural
+171,India,7,Delhi,8,South West,71,urban
+172,India,7,Delhi,9,South,71,rural
+173,India,7,Delhi,9,South,71,urban
+174,India,8,Rajasthan,1,Ganganagar,85,rural
+175,India,8,Rajasthan,1,Ganganagar,85,urban
+176,India,8,Rajasthan,2,Hanumangarh,85,rural
+177,India,8,Rajasthan,2,Hanumangarh,85,urban
+178,India,8,Rajasthan,3,Bikaner,81,rural
+179,India,8,Rajasthan,3,Bikaner,81,urban
+180,India,8,Rajasthan,4,Churu,85,rural
+181,India,8,Rajasthan,4,Churu,85,urban
+182,India,8,Rajasthan,5,Jhunjhununu,85,rural
+183,India,8,Rajasthan,5,Jhunjhununu,85,urban
+184,India,8,Rajasthan,6,Alwar,82,rural
+185,India,8,Rajasthan,6,Alwar,82,urban
+186,India,8,Rajasthan,7,Bharatpur,82,rural
+187,India,8,Rajasthan,7,Bharatpur,82,urban
+188,India,8,Rajasthan,8,Dhaulpur,82,rural
+189,India,8,Rajasthan,8,Dhaulpur,82,urban
+190,India,8,Rajasthan,9,Karauli,82,rural
+191,India,8,Rajasthan,9,Karauli,82,urban
+192,India,8,Rajasthan,10,SawaiMadhopur,82,rural
+193,India,8,Rajasthan,10,SawaiMadhopur,82,urban
+194,India,8,Rajasthan,11,Dausa,82,rural
+195,India,8,Rajasthan,11,Dausa,82,urban
+196,India,8,Rajasthan,12,Jaipur,82,rural
+197,India,8,Rajasthan,12,Jaipur,82,urban
+198,India,8,Rajasthan,13,Sikar,85,rural
+199,India,8,Rajasthan,13,Sikar,85,urban
+200,India,8,Rajasthan,14,Nagaur,85,rural
+201,India,8,Rajasthan,14,Nagaur,85,urban
+202,India,8,Rajasthan,15,Jodhpur,81,rural
+203,India,8,Rajasthan,15,Jodhpur,81,urban
+204,India,8,Rajasthan,16,Jaisalmer,81,rural
+205,India,8,Rajasthan,16,Jaisalmer,81,urban
+206,India,8,Rajasthan,17,Barmer,81,rural
+207,India,8,Rajasthan,17,Barmer,81,urban
+208,India,8,Rajasthan,18,Jalor,81,rural
+209,India,8,Rajasthan,18,Jalor,81,urban
+210,India,8,Rajasthan,19,Sirohi,81,rural
+211,India,8,Rajasthan,19,Sirohi,81,urban
+212,India,8,Rajasthan,20,Pali,81,rural
+213,India,8,Rajasthan,20,Pali,81,urban
+214,India,8,Rajasthan,21,Ajmer,82,rural
+215,India,8,Rajasthan,21,Ajmer,82,urban
+216,India,8,Rajasthan,22,Tonk,82,rural
+217,India,8,Rajasthan,22,Tonk,82,urban
+218,India,8,Rajasthan,23,Bundi,84,rural
+219,India,8,Rajasthan,23,Bundi,84,urban
+220,India,8,Rajasthan,24,Bhilwara,82,rural
+221,India,8,Rajasthan,24,Bhilwara,82,urban
+222,India,8,Rajasthan,25,Rajsamand,83,rural
+223,India,8,Rajasthan,25,Rajsamand,83,urban
+224,India,8,Rajasthan,26,Dungarpur,83,rural
+225,India,8,Rajasthan,26,Dungarpur,83,urban
+226,India,8,Rajasthan,27,Banswara,83,rural
+227,India,8,Rajasthan,27,Banswara,83,urban
+228,India,8,Rajasthan,28,Chittaurgarh,84,rural
+229,India,8,Rajasthan,28,Chittaurgarh,84,urban
+230,India,8,Rajasthan,29,Kota,84,rural
+231,India,8,Rajasthan,29,Kota,84,urban
+232,India,8,Rajasthan,30,Baran,84,rural
+233,India,8,Rajasthan,30,Baran,84,urban
+234,India,8,Rajasthan,31,Jhalawar,84,rural
+235,India,8,Rajasthan,31,Jhalawar,84,urban
+236,India,8,Rajasthan,32,Udaipur,83,rural
+237,India,8,Rajasthan,32,Udaipur,83,urban
+238,India,8,Rajasthan,33,Pratapgarh,84,rural
+239,India,9,Uttar Pradesh,1,Saharanpur,91,rural
+240,India,9,Uttar Pradesh,1,Saharanpur,91,urban
+241,India,9,Uttar Pradesh,2,Muzaffarnagar,91,rural
+242,India,9,Uttar Pradesh,2,Muzaffarnagar,91,urban
+243,India,9,Uttar Pradesh,3,Bijnor,91,rural
+244,India,9,Uttar Pradesh,3,Bijnor,91,urban
+245,India,9,Uttar Pradesh,4,Moradabad,91,rural
+246,India,9,Uttar Pradesh,4,Moradabad,91,urban
+247,India,9,Uttar Pradesh,5,Rampur,91,rural
+248,India,9,Uttar Pradesh,5,Rampur,91,urban
+249,India,9,Uttar Pradesh,6,JyotibaPhule Nagar,92,rural
+250,India,9,Uttar Pradesh,6,JyotibaPhule Nagar,92,urban
+251,India,9,Uttar Pradesh,7,Meerut,92,rural
+252,India,9,Uttar Pradesh,7,Meerut,92,urban
+253,India,9,Uttar Pradesh,8,Baghpat,92,rural
+254,India,9,Uttar Pradesh,8,Baghpat,92,urban
+255,India,9,Uttar Pradesh,9,Ghaziabad,92,rural
+256,India,9,Uttar Pradesh,9,Ghaziabad,92,urban
+257,India,9,Uttar Pradesh,10,Gautam Buddha Nagar,92,rural
+258,India,9,Uttar Pradesh,10,Gautam Buddha Nagar,92,urban
+259,India,9,Uttar Pradesh,11,Bulandshahr,95,rural
+260,India,9,Uttar Pradesh,11,Bulandshahr,95,urban
+261,India,9,Uttar Pradesh,12,Aligarh,95,rural
+262,India,9,Uttar Pradesh,12,Aligarh,95,urban
+263,India,9,Uttar Pradesh,13,Mahamaya Nagar,95,rural
+264,India,9,Uttar Pradesh,13,Mahamaya Nagar,95,urban
+265,India,9,Uttar Pradesh,14,Mathura,95,rural
+266,India,9,Uttar Pradesh,14,Mathura,95,urban
+267,India,9,Uttar Pradesh,15,Agra,95,rural
+268,India,9,Uttar Pradesh,15,Agra,95,urban
+269,India,9,Uttar Pradesh,16,Firozabad,95,rural
+270,India,9,Uttar Pradesh,16,Firozabad,95,urban
+271,India,9,Uttar Pradesh,17,Mainpuri,95,rural
+272,India,9,Uttar Pradesh,17,Mainpuri,95,urban
+273,India,9,Uttar Pradesh,18,Budaun,95,rural
+274,India,9,Uttar Pradesh,18,Budaun,95,urban
+275,India,9,Uttar Pradesh,19,Bareilly,95,rural
+276,India,9,Uttar Pradesh,19,Bareilly,95,urban
+277,India,9,Uttar Pradesh,20,Pilibhit,95,rural
+278,India,9,Uttar Pradesh,20,Pilibhit,95,urban
+279,India,9,Uttar Pradesh,21,Shahjahanpur,95,rural
+280,India,9,Uttar Pradesh,21,Shahjahanpur,95,urban
+281,India,9,Uttar Pradesh,22,Kheri,95,rural
+282,India,9,Uttar Pradesh,22,Kheri,95,urban
+283,India,9,Uttar Pradesh,23,Sitapur,92,rural
+284,India,9,Uttar Pradesh,23,Sitapur,92,urban
+285,India,9,Uttar Pradesh,24,Hardoi,92,rural
+286,India,9,Uttar Pradesh,24,Hardoi,92,urban
+287,India,9,Uttar Pradesh,25,Unnao,92,rural
+288,India,9,Uttar Pradesh,25,Unnao,92,urban
+289,India,9,Uttar Pradesh,26,Lucknow,92,rural
+290,India,9,Uttar Pradesh,26,Lucknow,92,urban
+291,India,9,Uttar Pradesh,27,Rae Bareli,92,rural
+292,India,9,Uttar Pradesh,27,Rae Bareli,92,urban
+293,India,9,Uttar Pradesh,28,Farrukhabad,95,rural
+294,India,9,Uttar Pradesh,28,Farrukhabad,95,urban
+295,India,9,Uttar Pradesh,29,Kannauj,95,rural
+296,India,9,Uttar Pradesh,29,Kannauj,95,urban
+297,India,9,Uttar Pradesh,30,Etawah,95,rural
+298,India,9,Uttar Pradesh,30,Etawah,95,urban
+299,India,9,Uttar Pradesh,31,Auraiya,95,rural
+300,India,9,Uttar Pradesh,31,Auraiya,95,urban
+301,India,9,Uttar Pradesh,32,Kanpur Dehat,92,rural
+302,India,9,Uttar Pradesh,32,Kanpur Dehat,92,urban
+303,India,9,Uttar Pradesh,33,Kanpur Nagar,92,rural
+304,India,9,Uttar Pradesh,33,Kanpur Nagar,92,urban
+305,India,9,Uttar Pradesh,34,Jalaun,94,rural
+306,India,9,Uttar Pradesh,34,Jalaun,94,urban
+307,India,9,Uttar Pradesh,35,Jhansi,94,rural
+308,India,9,Uttar Pradesh,35,Jhansi,94,urban
+309,India,9,Uttar Pradesh,36,Lalitpur,94,rural
+310,India,9,Uttar Pradesh,36,Lalitpur,94,urban
+311,India,9,Uttar Pradesh,37,Hamirpur,94,rural
+312,India,9,Uttar Pradesh,38,Mahoba,94,rural
+313,India,9,Uttar Pradesh,38,Mahoba,94,urban
+314,India,9,Uttar Pradesh,39,Banda,94,rural
+315,India,9,Uttar Pradesh,39,Banda,94,urban
+316,India,9,Uttar Pradesh,40,Chitrakoot,94,rural
+317,India,9,Uttar Pradesh,40,Chitrakoot,94,urban
+318,India,9,Uttar Pradesh,41,Fatehpur,92,rural
+319,India,9,Uttar Pradesh,41,Fatehpur,92,urban
+320,India,9,Uttar Pradesh,42,Pratapgarh,93,rural
+321,India,9,Uttar Pradesh,42,Pratapgarh,93,urban
+322,India,9,Uttar Pradesh,43,Kaushambi,93,rural
+323,India,9,Uttar Pradesh,43,Kaushambi,93,urban
+324,India,9,Uttar Pradesh,44,Allahabad,93,rural
+325,India,9,Uttar Pradesh,44,Allahabad,93,urban
+326,India,9,Uttar Pradesh,45,Bara Banki,92,rural
+327,India,9,Uttar Pradesh,45,Bara Banki,92,urban
+328,India,9,Uttar Pradesh,46,Faizabad,93,rural
+329,India,9,Uttar Pradesh,46,Faizabad,93,urban
+330,India,9,Uttar Pradesh,47,Ambedkar Nagar,93,rural
+331,India,9,Uttar Pradesh,47,Ambedkar Nagar,93,urban
+332,India,9,Uttar Pradesh,48,Sultanpur,93,rural
+333,India,9,Uttar Pradesh,48,Sultanpur,93,urban
+334,India,9,Uttar Pradesh,49,Bahraich,93,rural
+335,India,9,Uttar Pradesh,49,Bahraich,93,urban
+336,India,9,Uttar Pradesh,50,Shrawasti,93,rural
+337,India,9,Uttar Pradesh,51,Balrampur,93,rural
+338,India,9,Uttar Pradesh,51,Balrampur,93,urban
+339,India,9,Uttar Pradesh,52,Gonda,93,rural
+340,India,9,Uttar Pradesh,52,Gonda,93,urban
+341,India,9,Uttar Pradesh,53,Siddharthnagar,93,rural
+342,India,9,Uttar Pradesh,53,Siddharthnagar,93,urban
+343,India,9,Uttar Pradesh,54,Basti,93,rural
+344,India,9,Uttar Pradesh,54,Basti,93,urban
+345,India,9,Uttar Pradesh,55,SantKabir Nagar,93,rural
+346,India,9,Uttar Pradesh,55,SantKabir Nagar,93,urban
+347,India,9,Uttar Pradesh,56,Mahrajganj,93,rural
+348,India,9,Uttar Pradesh,56,Mahrajganj,93,urban
+349,India,9,Uttar Pradesh,57,Gorakhpur,93,rural
+350,India,9,Uttar Pradesh,57,Gorakhpur,93,urban
+351,India,9,Uttar Pradesh,58,Kushinagar,93,rural
+352,India,9,Uttar Pradesh,58,Kushinagar,93,urban
+353,India,9,Uttar Pradesh,59,Deoria,93,rural
+354,India,9,Uttar Pradesh,59,Deoria,93,urban
+355,India,9,Uttar Pradesh,60,Azamgarh,93,rural
+356,India,9,Uttar Pradesh,60,Azamgarh,93,urban
+357,India,9,Uttar Pradesh,61,Mau,93,rural
+358,India,9,Uttar Pradesh,61,Mau,93,urban
+359,India,9,Uttar Pradesh,62,Ballia,93,rural
+360,India,9,Uttar Pradesh,62,Ballia,93,urban
+361,India,9,Uttar Pradesh,63,Jaunpur,93,rural
+362,India,9,Uttar Pradesh,63,Jaunpur,93,urban
+363,India,9,Uttar Pradesh,64,Ghazipur,93,rural
+364,India,9,Uttar Pradesh,64,Ghazipur,93,urban
+365,India,9,Uttar Pradesh,65,Chandauli,93,rural
+366,India,9,Uttar Pradesh,65,Chandauli,93,urban
+367,India,9,Uttar Pradesh,66,Varanasi,93,rural
+368,India,9,Uttar Pradesh,66,Varanasi,93,urban
+369,India,9,Uttar Pradesh,67,SantRavidas Nagar (Bhadohi),93,rural
+370,India,9,Uttar Pradesh,67,SantRavidas Nagar (Bhadohi),93,urban
+371,India,9,Uttar Pradesh,68,Mirzapur,93,rural
+372,India,9,Uttar Pradesh,68,Mirzapur,93,urban
+373,India,9,Uttar Pradesh,69,Sonbhadra,93,rural
+374,India,9,Uttar Pradesh,69,Sonbhadra,93,urban
+375,India,9,Uttar Pradesh,70,Etah,95,rural
+376,India,9,Uttar Pradesh,70,Etah,95,urban
+377,India,9,Uttar Pradesh,71,Kanshiram Nagar,95,rural
+378,India,9,Uttar Pradesh,71,Kanshiram Nagar,95,urban
+379,India,10,Bihar,1,PashchimChamparan,101,rural
+380,India,10,Bihar,1,PashchimChamparan,101,urban
+381,India,10,Bihar,2,PurbaChamparan,101,rural
+382,India,10,Bihar,2,PurbaChamparan,101,urban
+383,India,10,Bihar,3,Sheohar,101,rural
+384,India,10,Bihar,4,Sitamarhi,101,rural
+385,India,10,Bihar,4,Sitamarhi,101,urban
+386,India,10,Bihar,5,Madhubani,101,rural
+387,India,10,Bihar,5,Madhubani,101,urban
+388,India,10,Bihar,6,Supaul,101,rural
+389,India,10,Bihar,7,Araria,101,rural
+390,India,10,Bihar,7,Araria,101,urban
+391,India,10,Bihar,8,Kishanganj,101,rural
+392,India,10,Bihar,8,Kishanganj,101,urban
+393,India,10,Bihar,9,Purnia,101,rural
+394,India,10,Bihar,9,Purnia,101,urban
+395,India,10,Bihar,10,Katihar,101,rural
+396,India,10,Bihar,10,Katihar,101,urban
+397,India,10,Bihar,11,Madhepura,101,rural
+398,India,10,Bihar,11,Madhepura,101,urban
+399,India,10,Bihar,12,Saharsa,101,rural
+400,India,10,Bihar,12,Saharsa,101,urban
+401,India,10,Bihar,13,Darbhanga,101,rural
+402,India,10,Bihar,13,Darbhanga,101,urban
+403,India,10,Bihar,14,Muzaffarpur,101,rural
+404,India,10,Bihar,14,Muzaffarpur,101,urban
+405,India,10,Bihar,15,Gopalganj,101,rural
+406,India,10,Bihar,15,Gopalganj,101,urban
+407,India,10,Bihar,16,Siwan,101,rural
+408,India,10,Bihar,16,Siwan,101,urban
+409,India,10,Bihar,17,Saran,101,rural
+410,India,10,Bihar,17,Saran,101,urban
+411,India,10,Bihar,18,Vaishali,101,rural
+412,India,10,Bihar,18,Vaishali,101,urban
+413,India,10,Bihar,19,Samastipur,101,rural
+414,India,10,Bihar,19,Samastipur,101,urban
+415,India,10,Bihar,20,Begusarai,101,rural
+416,India,10,Bihar,20,Begusarai,101,urban
+417,India,10,Bihar,21,Khagaria,101,rural
+418,India,10,Bihar,22,Bhagalpur,102,rural
+419,India,10,Bihar,22,Bhagalpur,102,urban
+420,India,10,Bihar,23,Banka,102,rural
+421,India,10,Bihar,23,Banka,102,urban
+422,India,10,Bihar,24,Munger,102,rural
+423,India,10,Bihar,24,Munger,102,urban
+424,India,10,Bihar,25,Lakhisarai,102,rural
+425,India,10,Bihar,25,Lakhisarai,102,urban
+426,India,10,Bihar,26,Sheikhpura,102,rural
+427,India,10,Bihar,26,Sheikhpura,102,urban
+428,India,10,Bihar,27,Nalanda,102,rural
+429,India,10,Bihar,27,Nalanda,102,urban
+430,India,10,Bihar,28,Patna,102,rural
+431,India,10,Bihar,28,Patna,102,urban
+432,India,10,Bihar,29,Bhojpur,102,rural
+433,India,10,Bihar,29,Bhojpur,102,urban
+434,India,10,Bihar,30,Buxar,102,rural
+435,India,10,Bihar,30,Buxar,102,urban
+436,India,10,Bihar,31,Kaimur(Bhabua),102,rural
+437,India,10,Bihar,31,Kaimur(Bhabua),102,urban
+438,India,10,Bihar,32,Rohtas,102,rural
+439,India,10,Bihar,32,Rohtas,102,urban
+440,India,10,Bihar,33,Aurangabad,102,rural
+441,India,10,Bihar,34,Gaya,102,rural
+442,India,10,Bihar,34,Gaya,102,urban
+443,India,10,Bihar,35,Nawada,102,rural
+444,India,10,Bihar,35,Nawada,102,urban
+445,India,10,Bihar,36,Jamui,102,rural
+446,India,10,Bihar,36,Jamui,102,urban
+447,India,10,Bihar,37,Jehanabad,102,rural
+448,India,10,Bihar,37,Jehanabad,102,urban
+449,India,10,Bihar,38,Arwal,102,rural
+450,India,10,Bihar,38,Arwal,102,urban
+451,India,11,Sikkim,1,North District,111,rural
+452,India,11,Sikkim,1,North District,111,urban
+453,India,11,Sikkim,2,West District,111,rural
+454,India,11,Sikkim,3,South District,111,rural
+455,India,11,Sikkim,3,South District,111,urban
+456,India,11,Sikkim,4,East District,111,rural
+457,India,11,Sikkim,4,East District,111,urban
+458,India,12,Arunachal Pradesh,1,Tawang,121,rural
+459,India,12,Arunachal Pradesh,2,WestKameng,121,rural
+460,India,12,Arunachal Pradesh,2,WestKameng,121,urban
+461,India,12,Arunachal Pradesh,3,EastKameng,121,rural
+462,India,12,Arunachal Pradesh,3,EastKameng,121,urban
+463,India,12,Arunachal Pradesh,4,Papum Pare,121,rural
+464,India,12,Arunachal Pradesh,4,Papum Pare,121,urban
+465,India,12,Arunachal Pradesh,5,Upper Subansiri,121,rural
+466,India,12,Arunachal Pradesh,5,Upper Subansiri,121,urban
+467,India,12,Arunachal Pradesh,6,West Siang,121,rural
+468,India,12,Arunachal Pradesh,6,West Siang,121,urban
+469,India,12,Arunachal Pradesh,7,East Siang,121,rural
+470,India,12,Arunachal Pradesh,7,East Siang,121,urban
+471,India,12,Arunachal Pradesh,8,Upper Siang,121,rural
+472,India,12,Arunachal Pradesh,8,Upper Siang,121,urban
+473,India,12,Arunachal Pradesh,9,Changlang,121,rural
+474,India,12,Arunachal Pradesh,9,Changlang,121,urban
+475,India,12,Arunachal Pradesh,10,Tirap,121,rural
+476,India,12,Arunachal Pradesh,10,Tirap,121,urban
+477,India,12,Arunachal Pradesh,11,LowerSubansiri,121,rural
+478,India,12,Arunachal Pradesh,11,LowerSubansiri,121,urban
+479,India,12,Arunachal Pradesh,12,KurungKumey,121,rural
+480,India,12,Arunachal Pradesh,12,KurungKumey,121,urban
+481,India,12,Arunachal Pradesh,14,Lower Dibang Valley,121,rural
+482,India,12,Arunachal Pradesh,14,Lower Dibang Valley,121,urban
+483,India,12,Arunachal Pradesh,15,Lohit,121,rural
+484,India,12,Arunachal Pradesh,15,Lohit,121,urban
+485,India,12,Arunachal Pradesh,16,Anjaw,121,rural
+486,India,13,Nagaland,1,Mon,131,rural
+487,India,13,Nagaland,1,Mon,131,urban
+488,India,13,Nagaland,2,Mokokchung,131,rural
+489,India,13,Nagaland,2,Mokokchung,131,urban
+490,India,13,Nagaland,3,Zunheboto,131,rural
+491,India,13,Nagaland,3,Zunheboto,131,urban
+492,India,13,Nagaland,4,Wokha,131,rural
+493,India,13,Nagaland,4,Wokha,131,urban
+494,India,13,Nagaland,5,Dimapur,131,rural
+495,India,13,Nagaland,5,Dimapur,131,urban
+496,India,13,Nagaland,6,Phek,131,rural
+497,India,13,Nagaland,6,Phek,131,urban
+498,India,13,Nagaland,7,Tuensang,131,rural
+499,India,13,Nagaland,7,Tuensang,131,urban
+500,India,13,Nagaland,8,Longleng,131,rural
+501,India,13,Nagaland,9,Kiphire,131,rural
+502,India,13,Nagaland,9,Kiphire,131,urban
+503,India,13,Nagaland,10,Kohima,131,rural
+504,India,13,Nagaland,10,Kohima,131,urban
+505,India,13,Nagaland,11,Peren,131,rural
+506,India,13,Nagaland,11,Peren,131,urban
+507,India,14,Manipur,1,Senapati,142,rural
+508,India,14,Manipur,3,Churachandpur,142,rural
+509,India,14,Manipur,4,Bishnupur,141,rural
+510,India,14,Manipur,4,Bishnupur,141,urban
+511,India,14,Manipur,5,Thoubal,141,rural
+512,India,14,Manipur,5,Thoubal,141,urban
+513,India,14,Manipur,6,Imphal West,141,rural
+514,India,14,Manipur,6,Imphal West,141,urban
+515,India,14,Manipur,7,Imphal East,141,rural
+516,India,14,Manipur,7,Imphal East,141,urban
+517,India,14,Manipur,8,Ukhrul,142,urban
+518,India,14,Manipur,9,Chandel,142,rural
+519,India,15,Mizoram,1,Mamit,151,rural
+520,India,15,Mizoram,1,Mamit,151,urban
+521,India,15,Mizoram,2,Kolasib,151,rural
+522,India,15,Mizoram,2,Kolasib,151,urban
+523,India,15,Mizoram,3,Aizawl,151,rural
+524,India,15,Mizoram,3,Aizawl,151,urban
+525,India,15,Mizoram,4,Champhai,151,rural
+526,India,15,Mizoram,4,Champhai,151,urban
+527,India,15,Mizoram,5,Serchhip,151,rural
+528,India,15,Mizoram,5,Serchhip,151,urban
+529,India,15,Mizoram,6,Lunglei,151,rural
+530,India,15,Mizoram,6,Lunglei,151,urban
+531,India,15,Mizoram,7,Lawngtlai,151,rural
+532,India,15,Mizoram,7,Lawngtlai,151,urban
+533,India,15,Mizoram,8,Saiha,151,rural
+534,India,15,Mizoram,8,Saiha,151,urban
+535,India,16,Tripura,1,West Tripura,161,rural
+536,India,16,Tripura,1,West Tripura,161,urban
+537,India,16,Tripura,2,South Tripura,161,rural
+538,India,16,Tripura,2,South Tripura,161,urban
+539,India,16,Tripura,3,Dhalai,161,rural
+540,India,16,Tripura,3,Dhalai,161,urban
+541,India,16,Tripura,4,North Tripura,161,rural
+542,India,16,Tripura,4,North Tripura,161,urban
+543,India,16,Tripura,5,5,161,rural
+544,India,16,Tripura,5,5,161,urban
+545,India,16,Tripura,6,6,161,rural
+546,India,16,Tripura,6,6,161,urban
+547,India,16,Tripura,7,7,161,rural
+548,India,16,Tripura,7,7,161,urban
+549,India,16,Tripura,8,8,161,rural
+550,India,16,Tripura,8,8,161,urban
+551,India,17,Meghalaya,1,West Garo Hills,171,rural
+552,India,17,Meghalaya,1,West Garo Hills,171,urban
+553,India,17,Meghalaya,2,East Garo Hills,171,rural
+554,India,17,Meghalaya,2,East Garo Hills,171,urban
+555,India,17,Meghalaya,3,South Garo Hills,171,rural
+556,India,17,Meghalaya,3,South Garo Hills,171,urban
+557,India,17,Meghalaya,4,West Khasi Hills,171,rural
+558,India,17,Meghalaya,4,West Khasi Hills,171,urban
+559,India,17,Meghalaya,5,Ribhoi,171,rural
+560,India,17,Meghalaya,5,Ribhoi,171,urban
+561,India,17,Meghalaya,6,East Khasi Hills,171,rural
+562,India,17,Meghalaya,6,East Khasi Hills,171,urban
+563,India,17,Meghalaya,7,Jaintia Hills,171,rural
+564,India,17,Meghalaya,7,Jaintia Hills,171,urban
+565,India,18,Assam,1,Kokrajhar,182,rural
+566,India,18,Assam,1,Kokrajhar,182,urban
+567,India,18,Assam,2,Dhubri,182,rural
+568,India,18,Assam,2,Dhubri,182,urban
+569,India,18,Assam,3,Goalpara,182,rural
+570,India,18,Assam,3,Goalpara,182,urban
+571,India,18,Assam,4,Barpeta,182,rural
+572,India,18,Assam,4,Barpeta,182,urban
+573,India,18,Assam,5,Morigaon,184,rural
+574,India,18,Assam,6,Nagaon,184,rural
+575,India,18,Assam,6,Nagaon,184,urban
+576,India,18,Assam,7,Sonitpur,184,rural
+577,India,18,Assam,7,Sonitpur,184,urban
+578,India,18,Assam,8,Lakhimpur,181,rural
+579,India,18,Assam,8,Lakhimpur,181,urban
+580,India,18,Assam,9,Dhemaji,181,rural
+581,India,18,Assam,9,Dhemaji,181,urban
+582,India,18,Assam,10,Tinsukia,181,rural
+583,India,18,Assam,10,Tinsukia,181,urban
+584,India,18,Assam,11,Dibrugarh,181,rural
+585,India,18,Assam,11,Dibrugarh,181,urban
+586,India,18,Assam,12,Sivasagar,181,rural
+587,India,18,Assam,12,Sivasagar,181,urban
+588,India,18,Assam,13,Jorhat,181,rural
+589,India,18,Assam,13,Jorhat,181,urban
+590,India,18,Assam,14,Golaghat,181,rural
+591,India,18,Assam,14,Golaghat,181,urban
+592,India,18,Assam,15,KarbiAnglong,183,rural
+593,India,18,Assam,15,KarbiAnglong,183,urban
+594,India,18,Assam,16,DimaHasao,183,rural
+595,India,18,Assam,16,DimaHasao,183,urban
+596,India,18,Assam,17,Cachar,183,rural
+597,India,18,Assam,17,Cachar,183,urban
+598,India,18,Assam,18,Karimganj,183,rural
+599,India,18,Assam,18,Karimganj,183,urban
+600,India,18,Assam,19,Hailakandi,183,rural
+601,India,18,Assam,19,Hailakandi,183,urban
+602,India,18,Assam,20,Bongaigaon,182,rural
+603,India,18,Assam,20,Bongaigaon,182,urban
+604,India,18,Assam,21,Chirang,182,rural
+605,India,18,Assam,21,Chirang,182,urban
+606,India,18,Assam,22,Kamrup,182,rural
+607,India,18,Assam,22,Kamrup,182,urban
+608,India,18,Assam,23,Kamrup Metropolitan,182,rural
+609,India,18,Assam,23,Kamrup Metropolitan,182,urban
+610,India,18,Assam,24,Nalbari,182,rural
+611,India,18,Assam,24,Nalbari,182,urban
+612,India,18,Assam,25,Baksa,182,rural
+613,India,18,Assam,26,Darrang,184,rural
+614,India,18,Assam,26,Darrang,184,urban
+615,India,18,Assam,27,Udalguri,184,rural
+616,India,18,Assam,27,Udalguri,184,urban
+617,India,18,Assam,28,28,184,rural
+618,India,18,Assam,28,28,184,urban
+619,India,18,Assam,29,29,183,rural
+620,India,18,Assam,29,29,183,urban
+621,India,18,Assam,30,30,181,rural
+622,India,18,Assam,31,31,182,rural
+623,India,18,Assam,32,32,184,rural
+624,India,18,Assam,33,33,181,rural
+625,India,19,West Bengal,1,Darjiling,191,rural
+626,India,19,West Bengal,1,Darjiling,191,urban
+627,India,19,West Bengal,2,Jalpaiguri,191,rural
+628,India,19,West Bengal,2,Jalpaiguri,191,urban
+629,India,19,West Bengal,3,Kochbihar,191,rural
+630,India,19,West Bengal,3,Kochbihar,191,urban
+631,India,19,West Bengal,4,Uttardinajpur,192,rural
+632,India,19,West Bengal,4,Uttardinajpur,192,urban
+633,India,19,West Bengal,5,DakshinDinajpur,192,rural
+634,India,19,West Bengal,6,Maldah,192,rural
+635,India,19,West Bengal,6,Maldah,192,urban
+636,India,19,West Bengal,7,Murshidabad,192,rural
+637,India,19,West Bengal,7,Murshidabad,192,urban
+638,India,19,West Bengal,8,Birbhum,192,rural
+639,India,19,West Bengal,8,Birbhum,192,urban
+640,India,19,West Bengal,9,Barddhaman,194,rural
+641,India,19,West Bengal,9,Barddhaman,194,urban
+642,India,19,West Bengal,10,Nadia,192,rural
+643,India,19,West Bengal,10,Nadia,192,urban
+644,India,19,West Bengal,11,Northtwentyfourparganas,193,rural
+645,India,19,West Bengal,11,Northtwentyfourparganas,193,urban
+646,India,19,West Bengal,12,Hugli,194,rural
+647,India,19,West Bengal,12,Hugli,194,urban
+648,India,19,West Bengal,13,Bankura,195,rural
+649,India,19,West Bengal,13,Bankura,195,urban
+650,India,19,West Bengal,14,Puruliya,195,rural
+651,India,19,West Bengal,14,Puruliya,195,urban
+652,India,19,West Bengal,15,Haora,194,rural
+653,India,19,West Bengal,15,Haora,194,urban
+654,India,19,West Bengal,16,Kolkata,193,urban
+655,India,19,West Bengal,17,South Twenty Four Parganas,193,rural
+656,India,19,West Bengal,17,South Twenty Four Parganas,193,urban
+657,India,19,West Bengal,18,PaschimMedinipur,195,rural
+658,India,19,West Bengal,18,PaschimMedinipur,195,urban
+659,India,19,West Bengal,19,Purbamedinipur,195,rural
+660,India,19,West Bengal,19,Purbamedinipur,195,urban
+661,India,19,West Bengal,20,20,191,rural
+662,India,19,West Bengal,20,20,191,urban
+663,India,19,West Bengal,21,21,191,rural
+664,India,19,West Bengal,22,22,195,rural
+665,India,19,West Bengal,22,22,195,urban
+666,India,19,West Bengal,23,23,194,rural
+667,India,19,West Bengal,23,23,194,urban
+668,India,20,Jharkhand,1,Garhwa,201,rural
+669,India,20,Jharkhand,1,Garhwa,201,urban
+670,India,20,Jharkhand,2,Chatra,202,rural
+671,India,20,Jharkhand,3,Kodarma,202,rural
+672,India,20,Jharkhand,3,Kodarma,202,urban
+673,India,20,Jharkhand,4,Giridih,202,rural
+674,India,20,Jharkhand,5,Deoghar,202,rural
+675,India,20,Jharkhand,5,Deoghar,202,urban
+676,India,20,Jharkhand,6,Godda,202,rural
+677,India,20,Jharkhand,7,Sahibganj,202,rural
+678,India,20,Jharkhand,7,Sahibganj,202,urban
+679,India,20,Jharkhand,8,Pakur,202,rural
+680,India,20,Jharkhand,9,Dhanbad,202,rural
+681,India,20,Jharkhand,9,Dhanbad,202,urban
+682,India,20,Jharkhand,10,Bokaro,202,rural
+683,India,20,Jharkhand,10,Bokaro,202,urban
+684,India,20,Jharkhand,11,Lohardaga,201,rural
+685,India,20,Jharkhand,11,Lohardaga,201,urban
+686,India,20,Jharkhand,12,PurbiSinghbhum,201,rural
+687,India,20,Jharkhand,12,PurbiSinghbhum,201,urban
+688,India,20,Jharkhand,13,Palamu,201,rural
+689,India,20,Jharkhand,13,Palamu,201,urban
+690,India,20,Jharkhand,14,Latehar,201,rural
+691,India,20,Jharkhand,14,Latehar,201,urban
+692,India,20,Jharkhand,15,Hazaribagh,202,rural
+693,India,20,Jharkhand,15,Hazaribagh,202,urban
+694,India,20,Jharkhand,16,Ramgarh,202,rural
+695,India,20,Jharkhand,16,Ramgarh,202,urban
+696,India,20,Jharkhand,17,Dumka,202,rural
+697,India,20,Jharkhand,17,Dumka,202,urban
+698,India,20,Jharkhand,18,Jamtara,202,rural
+699,India,20,Jharkhand,18,Jamtara,202,urban
+700,India,20,Jharkhand,19,Ranchi,201,rural
+701,India,20,Jharkhand,19,Ranchi,201,urban
+702,India,20,Jharkhand,20,Khunti,201,rural
+703,India,20,Jharkhand,20,Khunti,201,urban
+704,India,20,Jharkhand,21,Gumla,201,rural
+705,India,20,Jharkhand,22,Simdega,201,rural
+706,India,20,Jharkhand,23,PashchimiSinghbhum,201,rural
+707,India,20,Jharkhand,23,PashchimiSinghbhum,201,urban
+708,India,20,Jharkhand,24,Saraikela-Kharsawan,201,rural
+709,India,20,Jharkhand,24,Saraikela-Kharsawan,201,urban
+710,India,21,Odisha,1,Bargarh,213,rural
+711,India,21,Odisha,1,Bargarh,213,urban
+712,India,21,Odisha,2,Jharsuguda,213,rural
+713,India,21,Odisha,2,Jharsuguda,213,urban
+714,India,21,Odisha,3,Sambalpur,213,rural
+715,India,21,Odisha,3,Sambalpur,213,urban
+716,India,21,Odisha,4,Debagarh,213,rural
+717,India,21,Odisha,5,Sundargarh,213,rural
+718,India,21,Odisha,5,Sundargarh,213,urban
+719,India,21,Odisha,6,Kendujhar,213,rural
+720,India,21,Odisha,6,Kendujhar,213,urban
+721,India,21,Odisha,7,Mayurbhanj,213,rural
+722,India,21,Odisha,7,Mayurbhanj,213,urban
+723,India,21,Odisha,8,Baleshwar,211,rural
+724,India,21,Odisha,8,Baleshwar,211,urban
+725,India,21,Odisha,9,Bhadrak,211,rural
+726,India,21,Odisha,9,Bhadrak,211,urban
+727,India,21,Odisha,10,Kendrapara,211,rural
+728,India,21,Odisha,10,Kendrapara,211,urban
+729,India,21,Odisha,11,Jagatsinghapur,211,rural
+730,India,21,Odisha,11,Jagatsinghapur,211,urban
+731,India,21,Odisha,12,Cuttack,211,rural
+732,India,21,Odisha,12,Cuttack,211,urban
+733,India,21,Odisha,13,Jajapur,211,rural
+734,India,21,Odisha,13,Jajapur,211,urban
+735,India,21,Odisha,14,Dhenkanal,213,rural
+736,India,21,Odisha,14,Dhenkanal,213,urban
+737,India,21,Odisha,15,Anugul,213,rural
+738,India,21,Odisha,15,Anugul,213,urban
+739,India,21,Odisha,16,Nayagarh,211,rural
+740,India,21,Odisha,17,Khordha,211,rural
+741,India,21,Odisha,17,Khordha,211,urban
+742,India,21,Odisha,18,Puri,211,rural
+743,India,21,Odisha,18,Puri,211,urban
+744,India,21,Odisha,19,Ganjam,212,rural
+745,India,21,Odisha,19,Ganjam,212,urban
+746,India,21,Odisha,20,Gajapati,212,rural
+747,India,21,Odisha,20,Gajapati,212,urban
+748,India,21,Odisha,21,Kandhamal,212,rural
+749,India,21,Odisha,21,Kandhamal,212,urban
+750,India,21,Odisha,22,Baudh,212,rural
+751,India,21,Odisha,23,Subarnapur,212,rural
+752,India,21,Odisha,23,Subarnapur,212,urban
+753,India,21,Odisha,24,Balangir,212,rural
+754,India,21,Odisha,24,Balangir,212,urban
+755,India,21,Odisha,25,Nuapada,212,rural
+756,India,21,Odisha,26,Kalahandi,212,rural
+757,India,21,Odisha,27,Rayagada,212,rural
+758,India,21,Odisha,27,Rayagada,212,urban
+759,India,21,Odisha,28,Nabarangapur,212,rural
+760,India,21,Odisha,29,Koraput,212,rural
+761,India,21,Odisha,29,Koraput,212,urban
+762,India,21,Odisha,30,Malkangiri,212,rural
+763,India,21,Odisha,30,Malkangiri,212,urban
+764,India,22,Chhattisgarh,1,Koriya,221,rural
+765,India,22,Chhattisgarh,1,Koriya,221,urban
+766,India,22,Chhattisgarh,2,Surguja,221,rural
+767,India,22,Chhattisgarh,2,Surguja,221,urban
+768,India,22,Chhattisgarh,3,Jashpur,222,rural
+769,India,22,Chhattisgarh,4,Raigarh,222,rural
+770,India,22,Chhattisgarh,4,Raigarh,222,urban
+771,India,22,Chhattisgarh,5,Korba,222,rural
+772,India,22,Chhattisgarh,5,Korba,222,urban
+773,India,22,Chhattisgarh,6,Janjgir-Champa,222,rural
+774,India,22,Chhattisgarh,6,Janjgir-Champa,222,urban
+775,India,22,Chhattisgarh,7,Bilaspur,222,rural
+776,India,22,Chhattisgarh,7,Bilaspur,222,urban
+777,India,22,Chhattisgarh,8,Kabeerdham,222,rural
+778,India,22,Chhattisgarh,8,Kabeerdham,222,urban
+779,India,22,Chhattisgarh,9,Rajnandgaon,222,rural
+780,India,22,Chhattisgarh,9,Rajnandgaon,222,urban
+781,India,22,Chhattisgarh,10,Durg,222,rural
+782,India,22,Chhattisgarh,10,Durg,222,urban
+783,India,22,Chhattisgarh,11,Raipur,222,rural
+784,India,22,Chhattisgarh,11,Raipur,222,urban
+785,India,22,Chhattisgarh,12,Mahasamund,222,rural
+786,India,22,Chhattisgarh,12,Mahasamund,222,urban
+787,India,22,Chhattisgarh,13,Dhamtari,222,rural
+788,India,22,Chhattisgarh,13,Dhamtari,222,urban
+789,India,22,Chhattisgarh,14,Uttar BastarKanker,223,rural
+790,India,22,Chhattisgarh,15,Bastar,223,rural
+791,India,22,Chhattisgarh,15,Bastar,223,urban
+792,India,22,Chhattisgarh,16,Narayanpur,223,rural
+793,India,22,Chhattisgarh,17,DakshinBastarDantewada,223,urban
+794,India,22,Chhattisgarh,18,Bijapur,223,rural
+795,India,22,Chhattisgarh,18,Bijapur,223,urban
+796,India,22,Chhattisgarh,19,19,222,rural
+797,India,22,Chhattisgarh,19,19,222,urban
+798,India,22,Chhattisgarh,20,20,222,rural
+799,India,22,Chhattisgarh,20,20,222,urban
+800,India,22,Chhattisgarh,21,21,223,rural
+801,India,22,Chhattisgarh,22,22,223,rural
+802,India,22,Chhattisgarh,22,22,223,urban
+803,India,22,Chhattisgarh,23,23,222,rural
+804,India,22,Chhattisgarh,23,23,222,urban
+805,India,22,Chhattisgarh,24,24,222,rural
+806,India,22,Chhattisgarh,25,25,222,rural
+807,India,22,Chhattisgarh,25,25,222,urban
+808,India,22,Chhattisgarh,26,26,221,rural
+809,India,22,Chhattisgarh,26,26,221,urban
+810,India,22,Chhattisgarh,27,27,221,rural
+811,India,23,Madhya Pradesh,1,Sheopur,236,rural
+812,India,23,Madhya Pradesh,1,Sheopur,236,urban
+813,India,23,Madhya Pradesh,2,Morena,236,rural
+814,India,23,Madhya Pradesh,2,Morena,236,urban
+815,India,23,Madhya Pradesh,3,Bhind,236,rural
+816,India,23,Madhya Pradesh,3,Bhind,236,urban
+817,India,23,Madhya Pradesh,4,Gwalior,236,rural
+818,India,23,Madhya Pradesh,4,Gwalior,236,urban
+819,India,23,Madhya Pradesh,5,Datia,236,rural
+820,India,23,Madhya Pradesh,6,Shivpuri,236,rural
+821,India,23,Madhya Pradesh,6,Shivpuri,236,urban
+822,India,23,Madhya Pradesh,7,Tikamgarh,231,rural
+823,India,23,Madhya Pradesh,7,Tikamgarh,231,urban
+824,India,23,Madhya Pradesh,8,Chhatarpur,231,rural
+825,India,23,Madhya Pradesh,8,Chhatarpur,231,urban
+826,India,23,Madhya Pradesh,9,Panna,231,rural
+827,India,23,Madhya Pradesh,9,Panna,231,urban
+828,India,23,Madhya Pradesh,10,Sagar,232,rural
+829,India,23,Madhya Pradesh,10,Sagar,232,urban
+830,India,23,Madhya Pradesh,11,Damoh,232,rural
+831,India,23,Madhya Pradesh,11,Damoh,232,urban
+832,India,23,Madhya Pradesh,12,Satna,231,rural
+833,India,23,Madhya Pradesh,12,Satna,231,urban
+834,India,23,Madhya Pradesh,13,Rewa,231,rural
+835,India,23,Madhya Pradesh,13,Rewa,231,urban
+836,India,23,Madhya Pradesh,14,Umaria,231,rural
+837,India,23,Madhya Pradesh,15,Neemuch,233,rural
+838,India,23,Madhya Pradesh,15,Neemuch,233,urban
+839,India,23,Madhya Pradesh,16,Mandsaur,233,rural
+840,India,23,Madhya Pradesh,16,Mandsaur,233,urban
+841,India,23,Madhya Pradesh,17,Ratlam,233,rural
+842,India,23,Madhya Pradesh,17,Ratlam,233,urban
+843,India,23,Madhya Pradesh,18,Ujjain,233,rural
+844,India,23,Madhya Pradesh,18,Ujjain,233,urban
+845,India,23,Madhya Pradesh,19,Shajapur,233,rural
+846,India,23,Madhya Pradesh,19,Shajapur,233,urban
+847,India,23,Madhya Pradesh,20,Dewas,233,rural
+848,India,23,Madhya Pradesh,20,Dewas,233,urban
+849,India,23,Madhya Pradesh,21,Dhar,233,rural
+850,India,23,Madhya Pradesh,21,Dhar,233,urban
+851,India,23,Madhya Pradesh,22,Indore,233,rural
+852,India,23,Madhya Pradesh,22,Indore,233,urban
+853,India,23,Madhya Pradesh,23,West Nimar,235,rural
+854,India,23,Madhya Pradesh,23,West Nimar,235,urban
+855,India,23,Madhya Pradesh,24,Barwani,235,rural
+856,India,23,Madhya Pradesh,24,Barwani,235,urban
+857,India,23,Madhya Pradesh,25,Rajgarh,233,rural
+858,India,23,Madhya Pradesh,25,Rajgarh,233,urban
+859,India,23,Madhya Pradesh,26,Vidisha,232,rural
+860,India,23,Madhya Pradesh,26,Vidisha,232,urban
+861,India,23,Madhya Pradesh,27,Bhopal,232,rural
+862,India,23,Madhya Pradesh,27,Bhopal,232,urban
+863,India,23,Madhya Pradesh,28,Sehore,232,rural
+864,India,23,Madhya Pradesh,28,Sehore,232,urban
+865,India,23,Madhya Pradesh,29,Raisen,232,rural
+866,India,23,Madhya Pradesh,29,Raisen,232,urban
+867,India,23,Madhya Pradesh,30,Betul,235,rural
+868,India,23,Madhya Pradesh,30,Betul,235,urban
+869,India,23,Madhya Pradesh,31,Harda,235,rural
+870,India,23,Madhya Pradesh,31,Harda,235,urban
+871,India,23,Madhya Pradesh,32,Hoshangabad,235,rural
+872,India,23,Madhya Pradesh,32,Hoshangabad,235,urban
+873,India,23,Madhya Pradesh,33,Katni,234,rural
+874,India,23,Madhya Pradesh,33,Katni,234,urban
+875,India,23,Madhya Pradesh,34,Jabalpur,234,rural
+876,India,23,Madhya Pradesh,34,Jabalpur,234,urban
+877,India,23,Madhya Pradesh,35,Narsimhapur,234,rural
+878,India,23,Madhya Pradesh,35,Narsimhapur,234,urban
+879,India,23,Madhya Pradesh,36,Dindori,234,rural
+880,India,23,Madhya Pradesh,37,Mandla,234,rural
+881,India,23,Madhya Pradesh,38,Chhindwara,234,rural
+882,India,23,Madhya Pradesh,38,Chhindwara,234,urban
+883,India,23,Madhya Pradesh,39,Seoni,234,rural
+884,India,23,Madhya Pradesh,39,Seoni,234,urban
+885,India,23,Madhya Pradesh,40,Balaghat,234,rural
+886,India,23,Madhya Pradesh,40,Balaghat,234,urban
+887,India,23,Madhya Pradesh,41,Guna,236,rural
+888,India,23,Madhya Pradesh,41,Guna,236,urban
+889,India,23,Madhya Pradesh,42,Ashoknagar,236,rural
+890,India,23,Madhya Pradesh,42,Ashoknagar,236,urban
+891,India,23,Madhya Pradesh,43,Shahdol,231,rural
+892,India,23,Madhya Pradesh,43,Shahdol,231,urban
+893,India,23,Madhya Pradesh,44,Anuppur,231,rural
+894,India,23,Madhya Pradesh,44,Anuppur,231,urban
+895,India,23,Madhya Pradesh,45,Sidhi,231,rural
+896,India,23,Madhya Pradesh,45,Sidhi,231,urban
+897,India,23,Madhya Pradesh,46,Singrauli,231,rural
+898,India,23,Madhya Pradesh,46,Singrauli,231,urban
+899,India,23,Madhya Pradesh,47,Jhabua,233,rural
+900,India,23,Madhya Pradesh,48,Alirajpur,233,rural
+901,India,23,Madhya Pradesh,48,Alirajpur,233,urban
+902,India,23,Madhya Pradesh,49,East Nimar,235,rural
+903,India,23,Madhya Pradesh,49,East Nimar,235,urban
+904,India,23,Madhya Pradesh,50,Burhanpur,235,rural
+905,India,23,Madhya Pradesh,50,Burhanpur,235,urban
+906,India,24,Gujarat,1,Kachchh,244,rural
+907,India,24,Gujarat,1,Kachchh,244,urban
+908,India,24,Gujarat,2,BanasKantha,243,rural
+909,India,24,Gujarat,2,BanasKantha,243,urban
+910,India,24,Gujarat,3,Patan,243,rural
+911,India,24,Gujarat,3,Patan,243,urban
+912,India,24,Gujarat,4,Mahesana,242,rural
+913,India,24,Gujarat,4,Mahesana,242,urban
+914,India,24,Gujarat,5,SabarKantha,242,rural
+915,India,24,Gujarat,5,SabarKantha,242,urban
+916,India,24,Gujarat,6,Gandhinagar,242,rural
+917,India,24,Gujarat,6,Gandhinagar,242,urban
+918,India,24,Gujarat,7,Ahmadabad,242,rural
+919,India,24,Gujarat,7,Ahmadabad,242,urban
+920,India,24,Gujarat,8,Surendranagar,245,rural
+921,India,24,Gujarat,8,Surendranagar,245,urban
+922,India,24,Gujarat,9,Rajkot,245,rural
+923,India,24,Gujarat,9,Rajkot,245,urban
+924,India,24,Gujarat,10,Jamnagar,245,rural
+925,India,24,Gujarat,10,Jamnagar,245,urban
+926,India,24,Gujarat,11,Porbandar,245,rural
+927,India,24,Gujarat,11,Porbandar,245,urban
+928,India,24,Gujarat,12,Junagadh,245,rural
+929,India,24,Gujarat,12,Junagadh,245,urban
+930,India,24,Gujarat,13,Amreli,245,rural
+931,India,24,Gujarat,13,Amreli,245,urban
+932,India,24,Gujarat,14,Bhavnagar,245,rural
+933,India,24,Gujarat,14,Bhavnagar,245,urban
+934,India,24,Gujarat,15,Anand,242,rural
+935,India,24,Gujarat,15,Anand,242,urban
+936,India,24,Gujarat,16,Kheda,242,rural
+937,India,24,Gujarat,16,Kheda,242,urban
+938,India,24,Gujarat,17,PanchMahals,241,rural
+939,India,24,Gujarat,17,PanchMahals,241,urban
+940,India,24,Gujarat,18,Dohad,241,rural
+941,India,24,Gujarat,18,Dohad,241,urban
+942,India,24,Gujarat,19,Vadodara,241,rural
+943,India,24,Gujarat,19,Vadodara,241,urban
+944,India,24,Gujarat,20,Narmada,241,rural
+945,India,24,Gujarat,21,Bharuch,241,rural
+946,India,24,Gujarat,21,Bharuch,241,urban
+947,India,24,Gujarat,22,The Dangs,241,rural
+948,India,24,Gujarat,23,Navsari,241,rural
+949,India,24,Gujarat,23,Navsari,241,urban
+950,India,24,Gujarat,24,Valsad,241,rural
+951,India,24,Gujarat,24,Valsad,241,urban
+952,India,24,Gujarat,25,Surat,241,rural
+953,India,24,Gujarat,25,Surat,241,urban
+954,India,24,Gujarat,26,Tapi,241,rural
+955,India,24,Gujarat,26,Tapi,241,urban
+956,India,24,Gujarat,27,27,242,rural
+957,India,24,Gujarat,27,27,242,urban
+958,India,24,Gujarat,28,28,245,rural
+959,India,24,Gujarat,28,28,245,urban
+960,India,24,Gujarat,29,29,241,rural
+961,India,24,Gujarat,29,29,241,urban
+962,India,24,Gujarat,30,30,245,rural
+963,India,24,Gujarat,30,30,245,urban
+964,India,24,Gujarat,31,31,245,rural
+965,India,24,Gujarat,31,31,245,urban
+966,India,24,Gujarat,32,32,241,rural
+967,India,24,Gujarat,32,32,241,urban
+968,India,24,Gujarat,33,33,245,rural
+969,India,24,Gujarat,33,33,245,urban
+970,India,25,Dadra and Nagar Haveli and Daman and Diu,2,Diu,251,rural
+971,India,25,Dadra and Nagar Haveli and Daman and Diu,2,Diu,251,urban
+972,India,25,Dadra and Nagar Haveli and Daman and Diu,3,Daman,251,rural
+973,India,25,Dadra and Nagar Haveli and Daman and Diu,3,Daman,251,urban
+974,India,27,Maharashtra,1,Nandurbar,273,rural
+975,India,27,Maharashtra,1,Nandurbar,273,urban
+976,India,27,Maharashtra,2,Dhule,273,rural
+977,India,27,Maharashtra,2,Dhule,273,urban
+978,India,27,Maharashtra,3,Jalgaon,273,rural
+979,India,27,Maharashtra,3,Jalgaon,273,urban
+980,India,27,Maharashtra,4,Buldana,275,rural
+981,India,27,Maharashtra,4,Buldana,275,urban
+982,India,27,Maharashtra,5,Akola,275,rural
+983,India,27,Maharashtra,5,Akola,275,urban
+984,India,27,Maharashtra,6,Washim,275,rural
+985,India,27,Maharashtra,6,Washim,275,urban
+986,India,27,Maharashtra,7,Amravati,275,rural
+987,India,27,Maharashtra,7,Amravati,275,urban
+988,India,27,Maharashtra,8,Wardha,275,rural
+989,India,27,Maharashtra,8,Wardha,275,urban
+990,India,27,Maharashtra,9,Nagpur,275,rural
+991,India,27,Maharashtra,9,Nagpur,275,urban
+992,India,27,Maharashtra,10,Bhandara,276,rural
+993,India,27,Maharashtra,11,Gondiya,276,rural
+994,India,27,Maharashtra,11,Gondiya,276,urban
+995,India,27,Maharashtra,12,Gadchiroli,276,rural
+996,India,27,Maharashtra,12,Gadchiroli,276,urban
+997,India,27,Maharashtra,13,Chandrapur,276,rural
+998,India,27,Maharashtra,13,Chandrapur,276,urban
+999,India,27,Maharashtra,14,Yavatmal,275,rural
+1000,India,27,Maharashtra,14,Yavatmal,275,urban
+1001,India,27,Maharashtra,15,Nanded,274,rural
+1002,India,27,Maharashtra,15,Nanded,274,urban
+1003,India,27,Maharashtra,16,Hingoli,274,rural
+1004,India,27,Maharashtra,16,Hingoli,274,urban
+1005,India,27,Maharashtra,17,Parbhani,274,rural
+1006,India,27,Maharashtra,17,Parbhani,274,urban
+1007,India,27,Maharashtra,18,Jalna,274,rural
+1008,India,27,Maharashtra,18,Jalna,274,urban
+1009,India,27,Maharashtra,19,Aurangabad,274,rural
+1010,India,27,Maharashtra,19,Aurangabad,274,urban
+1011,India,27,Maharashtra,20,Nashik,273,rural
+1012,India,27,Maharashtra,20,Nashik,273,urban
+1013,India,27,Maharashtra,21,Thane,271,rural
+1014,India,27,Maharashtra,21,Thane,271,urban
+1015,India,27,Maharashtra,22,Mumbai Suburban,271,urban
+1016,India,27,Maharashtra,24,Raigarh,271,rural
+1017,India,27,Maharashtra,24,Raigarh,271,urban
+1018,India,27,Maharashtra,25,Pune,272,rural
+1019,India,27,Maharashtra,25,Pune,272,urban
+1020,India,27,Maharashtra,26,Ahmadnagar,272,rural
+1021,India,27,Maharashtra,26,Ahmadnagar,272,urban
+1022,India,27,Maharashtra,27,Bid,274,rural
+1023,India,27,Maharashtra,27,Bid,274,urban
+1024,India,27,Maharashtra,28,Latur,274,rural
+1025,India,27,Maharashtra,28,Latur,274,urban
+1026,India,27,Maharashtra,29,Osmanabad,274,rural
+1027,India,27,Maharashtra,29,Osmanabad,274,urban
+1028,India,27,Maharashtra,30,Solapur,272,rural
+1029,India,27,Maharashtra,30,Solapur,272,urban
+1030,India,27,Maharashtra,31,Satara,272,rural
+1031,India,27,Maharashtra,31,Satara,272,urban
+1032,India,27,Maharashtra,32,Ratnagiri,271,rural
+1033,India,27,Maharashtra,32,Ratnagiri,271,urban
+1034,India,27,Maharashtra,33,Sindhudurg,271,rural
+1035,India,27,Maharashtra,33,Sindhudurg,271,urban
+1036,India,27,Maharashtra,34,Kolhapur,272,rural
+1037,India,27,Maharashtra,34,Kolhapur,272,urban
+1038,India,27,Maharashtra,35,Sangli,272,rural
+1039,India,27,Maharashtra,35,Sangli,272,urban
+1040,India,28,Andhra Pradesh,1,Srikakulam,281,rural
+1041,India,28,Andhra Pradesh,1,Srikakulam,281,urban
+1042,India,28,Andhra Pradesh,2,Vizianagaram,281,rural
+1043,India,28,Andhra Pradesh,2,Vizianagaram,281,urban
+1044,India,28,Andhra Pradesh,3,Visakhapatnam,281,rural
+1045,India,28,Andhra Pradesh,3,Visakhapatnam,281,urban
+1046,India,28,Andhra Pradesh,4,East Godavari,281,rural
+1047,India,28,Andhra Pradesh,4,East Godavari,281,urban
+1048,India,28,Andhra Pradesh,5,West Godavari,281,rural
+1049,India,28,Andhra Pradesh,5,West Godavari,281,urban
+1050,India,28,Andhra Pradesh,6,Krishna,282,rural
+1051,India,28,Andhra Pradesh,6,Krishna,282,urban
+1052,India,28,Andhra Pradesh,7,Guntur,282,rural
+1053,India,28,Andhra Pradesh,7,Guntur,282,urban
+1054,India,28,Andhra Pradesh,8,Prakasam,282,rural
+1055,India,28,Andhra Pradesh,8,Prakasam,282,urban
+1056,India,28,Andhra Pradesh,9,Nellore,282,rural
+1057,India,28,Andhra Pradesh,9,Nellore,282,urban
+1058,India,28,Andhra Pradesh,10,Kadapa,283,rural
+1059,India,28,Andhra Pradesh,10,Kadapa,283,urban
+1060,India,28,Andhra Pradesh,11,Kurnool,283,rural
+1061,India,28,Andhra Pradesh,11,Kurnool,283,urban
+1062,India,28,Andhra Pradesh,12,Ananthapur,283,rural
+1063,India,28,Andhra Pradesh,12,Ananthapur,283,urban
+1064,India,28,Andhra Pradesh,13,Chittoor,283,rural
+1065,India,28,Andhra Pradesh,13,Chittoor,283,urban
+1066,India,29,Karnataka,1,Belgaum,294,rural
+1067,India,29,Karnataka,1,Belgaum,294,urban
+1068,India,29,Karnataka,2,Bagalkot,294,rural
+1069,India,29,Karnataka,2,Bagalkot,294,urban
+1070,India,29,Karnataka,3,Bijapur,294,rural
+1071,India,29,Karnataka,3,Bijapur,294,urban
+1072,India,29,Karnataka,4,Bidar,294,rural
+1073,India,29,Karnataka,4,Bidar,294,urban
+1074,India,29,Karnataka,5,Raichur,294,rural
+1075,India,29,Karnataka,5,Raichur,294,urban
+1076,India,29,Karnataka,6,Koppal,294,rural
+1077,India,29,Karnataka,6,Koppal,294,urban
+1078,India,29,Karnataka,7,Gadag,294,rural
+1079,India,29,Karnataka,7,Gadag,294,urban
+1080,India,29,Karnataka,8,Dharwad,294,rural
+1081,India,29,Karnataka,8,Dharwad,294,urban
+1082,India,29,Karnataka,9,Uttara Kannada,291,rural
+1083,India,29,Karnataka,9,Uttara Kannada,291,urban
+1084,India,29,Karnataka,10,Haveri,294,rural
+1085,India,29,Karnataka,10,Haveri,294,urban
+1086,India,29,Karnataka,11,Bellary,294,rural
+1087,India,29,Karnataka,11,Bellary,294,urban
+1088,India,29,Karnataka,12,Chitradurga,294,rural
+1089,India,29,Karnataka,12,Chitradurga,294,urban
+1090,India,29,Karnataka,13,Davanagere,294,rural
+1091,India,29,Karnataka,13,Davanagere,294,urban
+1092,India,29,Karnataka,14,Shimoga,292,rural
+1093,India,29,Karnataka,14,Shimoga,292,urban
+1094,India,29,Karnataka,15,Udupi,291,rural
+1095,India,29,Karnataka,15,Udupi,291,urban
+1096,India,29,Karnataka,16,Chikmagalur,292,rural
+1097,India,29,Karnataka,16,Chikmagalur,292,urban
+1098,India,29,Karnataka,17,Tumkur,293,rural
+1099,India,29,Karnataka,17,Tumkur,293,urban
+1100,India,29,Karnataka,18,Bangalore,293,rural
+1101,India,29,Karnataka,18,Bangalore,293,urban
+1102,India,29,Karnataka,19,Mandya,293,rural
+1103,India,29,Karnataka,19,Mandya,293,urban
+1104,India,29,Karnataka,20,Hassan,292,rural
+1105,India,29,Karnataka,20,Hassan,292,urban
+1106,India,29,Karnataka,21,Dakshina Kannada,291,rural
+1107,India,29,Karnataka,21,Dakshina Kannada,291,urban
+1108,India,29,Karnataka,22,Kodagu,292,rural
+1109,India,29,Karnataka,23,Mysore,293,rural
+1110,India,29,Karnataka,23,Mysore,293,urban
+1111,India,29,Karnataka,24,Chamarajanagar,293,rural
+1112,India,29,Karnataka,24,Chamarajanagar,293,urban
+1113,India,29,Karnataka,25,Gulbarga,294,rural
+1114,India,29,Karnataka,25,Gulbarga,294,urban
+1115,India,29,Karnataka,26,Yadgir,294,rural
+1116,India,29,Karnataka,26,Yadgir,294,urban
+1117,India,29,Karnataka,27,Kolar,293,rural
+1118,India,29,Karnataka,27,Kolar,293,urban
+1119,India,29,Karnataka,28,Chikkaballapura,293,rural
+1120,India,29,Karnataka,28,Chikkaballapura,293,urban
+1121,India,29,Karnataka,29,Bangalore Rural,293,rural
+1122,India,29,Karnataka,29,Bangalore Rural,293,urban
+1123,India,29,Karnataka,30,Ramanagara,293,rural
+1124,India,29,Karnataka,30,Ramanagara,293,urban
+1125,India,30,Goa,1,North Goa,301,rural
+1126,India,30,Goa,1,North Goa,301,urban
+1127,India,30,Goa,2,South Goa,301,rural
+1128,India,30,Goa,2,South Goa,301,urban
+1129,India,31,Lakshadweep,1,Lakshadweep,311,rural
+1130,India,31,Lakshadweep,1,Lakshadweep,311,urban
+1131,India,32,Kerala,1,Kasaragod,321,rural
+1132,India,32,Kerala,1,Kasaragod,321,urban
+1133,India,32,Kerala,2,Kannur,321,rural
+1134,India,32,Kerala,2,Kannur,321,urban
+1135,India,32,Kerala,3,Wayanad,321,rural
+1136,India,32,Kerala,4,Kozhikode,321,rural
+1137,India,32,Kerala,4,Kozhikode,321,urban
+1138,India,32,Kerala,5,Malappuram,321,rural
+1139,India,32,Kerala,5,Malappuram,321,urban
+1140,India,32,Kerala,6,Palakkad,321,rural
+1141,India,32,Kerala,6,Palakkad,321,urban
+1142,India,32,Kerala,7,Thrissur,322,rural
+1143,India,32,Kerala,7,Thrissur,322,urban
+1144,India,32,Kerala,8,Ernakulam,322,rural
+1145,India,32,Kerala,8,Ernakulam,322,urban
+1146,India,32,Kerala,9,Idukki,322,rural
+1147,India,32,Kerala,9,Idukki,322,urban
+1148,India,32,Kerala,10,Kottayam,322,rural
+1149,India,32,Kerala,10,Kottayam,322,urban
+1150,India,32,Kerala,11,Alappuzha,322,rural
+1151,India,32,Kerala,11,Alappuzha,322,urban
+1152,India,32,Kerala,12,Pathanamthitta,322,rural
+1153,India,32,Kerala,12,Pathanamthitta,322,urban
+1154,India,32,Kerala,13,Kollam,322,rural
+1155,India,32,Kerala,13,Kollam,322,urban
+1156,India,32,Kerala,14,Thiruvananthapuram,322,rural
+1157,India,32,Kerala,14,Thiruvananthapuram,322,urban
+1158,India,33,Tamil Nadu,1,Thiruvallur,331,rural
+1159,India,33,Tamil Nadu,1,Thiruvallur,331,urban
+1160,India,33,Tamil Nadu,2,Chennai,331,urban
+1161,India,33,Tamil Nadu,3,Kancheepuram,331,rural
+1162,India,33,Tamil Nadu,3,Kancheepuram,331,urban
+1163,India,33,Tamil Nadu,4,Vellore,331,rural
+1164,India,33,Tamil Nadu,4,Vellore,331,urban
+1165,India,33,Tamil Nadu,5,Tiruvannamalai,331,rural
+1166,India,33,Tamil Nadu,5,Tiruvannamalai,331,urban
+1167,India,33,Tamil Nadu,6,Viluppuram,331,rural
+1168,India,33,Tamil Nadu,6,Viluppuram,331,urban
+1169,India,33,Tamil Nadu,7,Salem,334,rural
+1170,India,33,Tamil Nadu,7,Salem,334,urban
+1171,India,33,Tamil Nadu,8,Namakkal,334,rural
+1172,India,33,Tamil Nadu,8,Namakkal,334,urban
+1173,India,33,Tamil Nadu,9,Erode,334,rural
+1174,India,33,Tamil Nadu,9,Erode,334,urban
+1175,India,33,Tamil Nadu,10,The Nilgiris,334,urban
+1176,India,33,Tamil Nadu,11,Dindigul,333,rural
+1177,India,33,Tamil Nadu,11,Dindigul,333,urban
+1178,India,33,Tamil Nadu,12,Karur,332,rural
+1179,India,33,Tamil Nadu,12,Karur,332,urban
+1180,India,33,Tamil Nadu,13,Tiruchirappalli,332,rural
+1181,India,33,Tamil Nadu,13,Tiruchirappalli,332,urban
+1182,India,33,Tamil Nadu,14,Perambalur,332,rural
+1183,India,33,Tamil Nadu,14,Perambalur,332,urban
+1184,India,33,Tamil Nadu,15,Ariyalur,332,rural
+1185,India,33,Tamil Nadu,15,Ariyalur,332,urban
+1186,India,33,Tamil Nadu,16,Cuddalore,331,rural
+1187,India,33,Tamil Nadu,16,Cuddalore,331,urban
+1188,India,33,Tamil Nadu,17,Nagapattinam,332,rural
+1189,India,33,Tamil Nadu,17,Nagapattinam,332,urban
+1190,India,33,Tamil Nadu,18,Thiruvarur,332,rural
+1191,India,33,Tamil Nadu,18,Thiruvarur,332,urban
+1192,India,33,Tamil Nadu,19,Thanjavur,332,rural
+1193,India,33,Tamil Nadu,19,Thanjavur,332,urban
+1194,India,33,Tamil Nadu,20,Pudukkottai,332,rural
+1195,India,33,Tamil Nadu,20,Pudukkottai,332,urban
+1196,India,33,Tamil Nadu,21,Sivaganga,333,rural
+1197,India,33,Tamil Nadu,21,Sivaganga,333,urban
+1198,India,33,Tamil Nadu,22,Madurai,333,rural
+1199,India,33,Tamil Nadu,22,Madurai,333,urban
+1200,India,33,Tamil Nadu,23,Theni,333,rural
+1201,India,33,Tamil Nadu,23,Theni,333,urban
+1202,India,33,Tamil Nadu,24,Virudhunagar,333,rural
+1203,India,33,Tamil Nadu,24,Virudhunagar,333,urban
+1204,India,33,Tamil Nadu,25,Ramanathapuram,333,rural
+1205,India,33,Tamil Nadu,25,Ramanathapuram,333,urban
+1206,India,33,Tamil Nadu,26,Thoothukkudi,333,rural
+1207,India,33,Tamil Nadu,26,Thoothukkudi,333,urban
+1208,India,33,Tamil Nadu,27,Tirunelveli,333,rural
+1209,India,33,Tamil Nadu,27,Tirunelveli,333,urban
+1210,India,33,Tamil Nadu,28,Kanniyakumari,333,rural
+1211,India,33,Tamil Nadu,28,Kanniyakumari,333,urban
+1212,India,33,Tamil Nadu,29,Dharmapuri,334,rural
+1213,India,33,Tamil Nadu,29,Dharmapuri,334,urban
+1214,India,33,Tamil Nadu,30,Krishnagiri,334,rural
+1215,India,33,Tamil Nadu,30,Krishnagiri,334,urban
+1216,India,33,Tamil Nadu,31,Coimbatore,334,rural
+1217,India,33,Tamil Nadu,31,Coimbatore,334,urban
+1218,India,33,Tamil Nadu,32,Tiruppur,334,rural
+1219,India,33,Tamil Nadu,32,Tiruppur,334,urban
+1220,India,34,Puducherry,1,YANAM,341,urban
+1221,India,34,Puducherry,2,Puducherry,341,rural
+1222,India,34,Puducherry,2,Puducherry,341,urban
+1223,India,34,Puducherry,4,Karaikal,341,rural
+1224,India,34,Puducherry,4,Karaikal,341,urban
+1225,India,35,Andaman & Nicobar,1,Nicobars,351,rural
+1226,India,35,Andaman & Nicobar,2,North & Middle Andaman,351,rural
+1227,India,35,Andaman & Nicobar,2,North & Middle Andaman,351,urban
+1228,India,35,Andaman & Nicobar,3,South Andaman,351,rural
+1229,India,35,Andaman & Nicobar,3,South Andaman,351,urban
+1230,India,36,Telangana,1,Adilabad,361,rural
+1231,India,36,Telangana,1,Adilabad,361,urban
+1232,India,36,Telangana,2,Nizamabad,361,rural
+1233,India,36,Telangana,2,Nizamabad,361,urban
+1234,India,36,Telangana,3,Karimnagar,361,rural
+1235,India,36,Telangana,3,Karimnagar,361,urban
+1236,India,36,Telangana,4,Medak,361,rural
+1237,India,36,Telangana,4,Medak,361,urban
+1238,India,36,Telangana,5,Hyderabad District,361,rural
+1239,India,36,Telangana,5,Hyderabad District,361,urban
+1240,India,36,Telangana,6,Rangareddy,362,rural
+1241,India,36,Telangana,6,Rangareddy,362,urban
+1242,India,36,Telangana,7,Mahabubnagar,362,rural
+1243,India,36,Telangana,8,Nalgonda,362,urban
+1244,India,36,Telangana,9,Warangal,362,rural
+1245,India,36,Telangana,9,Warangal,362,urban
+1246,India,36,Telangana,10,Khammam,362,rural
+1247,India,36,Telangana,11,11,362,rural
+1248,India,36,Telangana,12,12,362,rural
+1249,India,36,Telangana,12,12,362,urban
+1250,India,36,Telangana,13,13,362,rural
+1251,India,36,Telangana,13,13,362,urban
+1252,India,36,Telangana,14,14,362,rural
+1253,India,36,Telangana,14,14,362,urban
+1254,India,36,Telangana,15,15,361,rural
+1255,India,36,Telangana,16,16,361,rural
+1256,India,36,Telangana,16,16,361,urban
+1257,India,36,Telangana,17,17,361,rural
+1258,India,36,Telangana,18,18,361,rural
+1259,India,36,Telangana,18,18,361,urban
+1260,India,36,Telangana,19,19,362,rural
+1261,India,36,Telangana,19,19,362,urban
+1262,India,36,Telangana,20,20,362,rural
+1263,India,36,Telangana,20,20,362,urban
+1264,India,36,Telangana,21,21,361,rural
+1265,India,36,Telangana,21,21,361,urban
+1266,India,36,Telangana,22,22,361,urban
+1267,India,36,Telangana,23,23,361,rural
+1268,India,36,Telangana,23,23,361,urban
+1269,India,36,Telangana,24,24,361,rural
+1270,India,36,Telangana,24,24,361,urban
+1271,India,36,Telangana,25,25,361,rural
+1272,India,36,Telangana,25,25,361,urban
+1273,India,36,Telangana,26,26,361,rural
+1274,India,36,Telangana,27,27,361,rural
+1275,India,36,Telangana,28,28,361,rural
+1276,India,36,Telangana,28,28,361,urban
+1277,India,36,Telangana,29,29,362,rural
+1278,India,36,Telangana,29,29,362,urban
+1279,India,36,Telangana,30,30,362,rural
+1280,India,36,Telangana,30,30,362,urban
+1281,India,36,Telangana,31,31,362,rural
+1282,India,36,Telangana,31,31,362,urban
+1283,India,36,Telangana,32,32,362,rural
+1284,India,36,Telangana,33,33,361,rural
+1285,India,36,Telangana,33,33,361,urban
+1286,India,37,Ladakh,1,Kargil,371,rural
+1287,India,37,Ladakh,1,Kargil,371,urban
+1288,India,37,Ladakh,2,Leh,371,rural
+1289,India,37,Ladakh,2,Leh,371,urban

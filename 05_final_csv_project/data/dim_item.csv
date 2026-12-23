@@ -1,0 +1,184 @@
+item_code,item_name,category,section,recall_period,is_beverage,is_subtotal
+11,soda drinks (litre),Beverages,sec-6.8-FDQ,Last week,1,0
+270,tea cups (no.),Beverages,sec-6.8-FDQ,Last week,1,0
+271,tea leaf (gm),Beverages,sec-6.8-FDQ,Last week,1,0
+272,coffee cups (no.),Beverages,sec-6.8-FDQ,Last week,1,0
+273,coffee powder (gm),Beverages,sec-6.8-FDQ,Last week,1,0
+274,mineral water (litre),Beverages,sec-6.8-FDQ,Last week,1,0
+275,other cold beverages bottled/canned (litre),Beverages,sec-6.8-FDQ,Last week,1,0
+276,"fruit juice and shake, sugarcane/ date-palm juice, etc.",Beverages,sec-6.8-FDQ,Last week,1,0
+278,"other beverages cocoa, drinking chocolate, health drinks, etc.",Beverages,sec-6.8-FDQ,Last week,1,0
+279,beverages sub-total,Beverages,sec-6.8-FDQ,Last week,1,1
+1,coarse grains PDS,Cereals,sec-5.1-FDQ,Last month,0,0
+2,coarse grains other sources,Cereals,sec-5.1-FDQ,Last month,0,0
+55,jowar and its products - PDS,Cereals,sec-5.1-FDQ,Last month,0,0
+56,bajra and its products - PDS,Cereals,sec-5.1-FDQ,Last month,0,0
+59,ragi and its products - PDS,Cereals,sec-5.1-FDQ,Last month,0,0
+61,rice-free,Cereals,sec-5.1-FDQ,Last month,0,0
+62,wheat/atta-free,Cereals,sec-5.1-FDQ,Last month,0,0
+63,jowar and its products - free,Cereals,sec-5.1-FDQ,Last month,0,0
+64,bajra and its products - free,Cereals,sec-5.1-FDQ,Last month,0,0
+65,maize and its products - free,Cereals,sec-5.1-FDQ,Last month,0,0
+66,barley and its products - free,Cereals,sec-5.1-FDQ,Last month,0,0
+67,ragi and its products - free,Cereals,sec-5.1-FDQ,Last month,0,0
+68,small millets and its products - free,Cereals,sec-5.1-FDQ,Last month,0,0
+70,coarse grains free,Cereals,sec-5.1-FDQ,Last month,0,0
+101,rice PDS,Cereals,sec-5.1-FDQ,Last month,0,0
+102,rice other sources,Cereals,sec-5.1-FDQ,Last month,0,0
+103,chira,Cereals,sec-5.1-FDQ,Last month,0,0
+105,muri,Cereals,sec-5.1-FDQ,Last month,0,0
+106,other rice products,Cereals,sec-5.1-FDQ,Last month,0,0
+107,wheat atta PDS,Cereals,sec-5.1-FDQ,Last month,0,0
+108,wheat atta other sources,Cereals,sec-5.1-FDQ,Last month,0,0
+110,maida,Cereals,sec-5.1-FDQ,Last month,0,0
+111,suji rawa,Cereals,sec-5.1-FDQ,Last month,0,0
+112,vermicelli sewai,Cereals,sec-5.1-FDQ,Last month,0,0
+114,other wheat products,Cereals,sec-5.1-FDQ,Last month,0,0
+115,jowar and its products,Cereals,sec-5.1-FDQ,Last month,0,0
+116,bajra and its products,Cereals,sec-5.1-FDQ,Last month,0,0
+117,maize and its products,Cereals,sec-5.1-FDQ,Last month,0,0
+118,barley and its products,Cereals,sec-5.1-FDQ,Last month,0,0
+120,small millets and its products,Cereals,sec-5.1-FDQ,Last month,0,0
+121,ragi and its products,Cereals,sec-5.1-FDQ,Last month,0,0
+122,other cereals products,Cereals,sec-5.1-FDQ,Last month,0,0
+129,cereal sub-total,Cereals,sec-5.1-FDQ,Last month,0,1
+139,"cereal substitutes (tapiocal, etc)",Cereals,sec-5.1-FDQ,Last month,0,0
+8,apricot,Dry Fruits,sec-6.4-FDQ,Last week,0,0
+10,dry fig (anjeer),Dry Fruits,sec-6.4-FDQ,Last week,0,0
+94,"other dry fruits (apricot, dry fig, anjeer, others)",Dry Fruits,sec-6.4-FDQ,Last week,0,0
+240,coconut - copra,Dry Fruits,sec-6.4-FDQ,Last week,0,0
+241,groundnut,Dry Fruits,sec-6.4-FDQ,Last week,0,0
+242,dates,Dry Fruits,sec-6.4-FDQ,Last week,0,0
+243,cashew nut,Dry Fruits,sec-6.4-FDQ,Last week,0,0
+245,"other nuts (almond, pistachio, walnut, hazelnut, etc.)",Dry Fruits,sec-6.4-FDQ,Last week,0,0
+246,"raisin (kishmish), monacca, etc.",Dry Fruits,sec-6.4-FDQ,Last week,0,0
+247,other dry fruits,Dry Fruits,sec-6.4-FDQ,Last week,0,0
+249,fruits (dry) sub-total,Dry Fruits,sec-6.4-FDQ,Last week,0,1
+75,edible oil - free,Edible Oils,sec-6.6-FDQ,Last week,0,0
+95,"edible oil others (vanaspati, margarine, others)",Edible Oils,sec-6.6-FDQ,Last week,0,0
+180,"vanaspati, margarine",Edible Oils,sec-6.6-FDQ,Last week,0,0
+181,mustard oil,Edible Oils,sec-6.6-FDQ,Last week,0,0
+182,groundnut oil,Edible Oils,sec-6.6-FDQ,Last week,0,0
+183,coconut oil,Edible Oils,sec-6.6-FDQ,Last week,0,0
+184,"refined oil [sunflower, soyabean, palm oil, vegetable oil, etc.]",Edible Oils,sec-6.6-FDQ,Last week,0,0
+185,edible oil - others,Edible Oils,sec-6.6-FDQ,Last week,0,0
+188,edible oil - PDS,Edible Oils,sec-6.6-FDQ,Last week,0,0
+189,edible oil sub-total,Edible Oils,sec-6.6-FDQ,Last week,0,1
+190,eggs (no.),"Eggs, Fish & Meat",sec-6.5-FDQ,Last week,0,0
+191,"fish, prawn","Eggs, Fish & Meat",sec-6.5-FDQ,Last week,0,0
+192,goat meat/ mutton,"Eggs, Fish & Meat",sec-6.5-FDQ,Last week,0,0
+193,beef/ buffalo meat,"Eggs, Fish & Meat",sec-6.5-FDQ,Last week,0,0
+194,pork,"Eggs, Fish & Meat",sec-6.5-FDQ,Last week,0,0
+195,chicken,"Eggs, Fish & Meat",sec-6.5-FDQ,Last week,0,0
+196,"others -  birds, crab, oyster, etc.","Eggs, Fish & Meat",sec-6.5-FDQ,Last week,0,0
+199,"egg, fish & meat sub-total","Eggs, Fish & Meat",sec-6.5-FDQ,Last week,0,1
+93,"other fresh fruits (litchi, pears/nashpati, singara, jackfruit, berries, pineapple, others)",Fresh Fruits,sec-6.3-FDQ,Last week,0,0
+220,banana (no.),Fresh Fruits,sec-6.3-FDQ,Last week,0,0
+221,jackfruit,Fresh Fruits,sec-6.3-FDQ,Last week,0,0
+222,watermelon,Fresh Fruits,sec-6.3-FDQ,Last week,0,0
+223,pineapple,Fresh Fruits,sec-6.3-FDQ,Last week,0,0
+224,coconut (no.),Fresh Fruits,sec-6.3-FDQ,Last week,0,0
+225,green coconut (no.),Fresh Fruits,sec-6.3-FDQ,Last week,0,0
+226,guava,Fresh Fruits,sec-6.3-FDQ,Last week,0,0
+227,singara,Fresh Fruits,sec-6.3-FDQ,Last week,0,0
+228,"orange, sweet lime(mausami) (no.)",Fresh Fruits,sec-6.3-FDQ,Last week,0,0
+230,papaya,Fresh Fruits,sec-6.3-FDQ,Last week,0,0
+231,mango,Fresh Fruits,sec-6.3-FDQ,Last week,0,0
+232,kharbooza,Fresh Fruits,sec-6.3-FDQ,Last week,0,0
+233,pears / nashpati,Fresh Fruits,sec-6.3-FDQ,Last week,0,0
+234,berries,Fresh Fruits,sec-6.3-FDQ,Last week,0,0
+235,litchi,Fresh Fruits,sec-6.3-FDQ,Last week,0,0
+236,apple,Fresh Fruits,sec-6.3-FDQ,Last week,0,0
+237,grapes,Fresh Fruits,sec-6.3-FDQ,Last week,0,0
+238,other fresh fruits,Fresh Fruits,sec-6.3-FDQ,Last week,0,0
+239,fruits (fresh) sub-total,Fresh Fruits,sec-6.3-FDQ,Last week,0,1
+3,paneer,Milk & Dairy,sec-6.1-FDQ,Last week,0,0
+4,prepared sweets,Milk & Dairy,sec-6.1-FDQ,Last week,0,0
+5,cheese (gm),Milk & Dairy,sec-6.1-FDQ,Last week,0,0
+6,lassi,Milk & Dairy,sec-6.1-FDQ,Last week,0,0
+7,butter milk,Milk & Dairy,sec-6.1-FDQ,Last week,0,0
+92,"other milk products (lassi, butter milk, others)",Milk & Dairy,sec-6.1-FDQ,Last week,0,0
+160,milk - liquid (litre),Milk & Dairy,sec-6.1-FDQ,Last week,0,0
+162,milk - condensed/ powder,Milk & Dairy,sec-6.1-FDQ,Last week,0,0
+163,"curd, yogurt",Milk & Dairy,sec-6.1-FDQ,Last week,0,0
+164,ghee,Milk & Dairy,sec-6.1-FDQ,Last week,0,0
+165,butter,Milk & Dairy,sec-6.1-FDQ,Last week,0,0
+166,ice-cream,Milk & Dairy,sec-6.1-FDQ,Last week,0,0
+167,other milk products,Milk & Dairy,sec-6.1-FDQ,Last week,0,0
+169,milk & milk products - sub-total,Milk & Dairy,sec-6.1-FDQ,Last week,0,1
+12,"breakfast cereals (oats, cornflakes, muesli etc.)",Packaged Processed Food,sec-7.2-FDQ,Last week,0,0
+13,Biscuits,Packaged Processed Food,sec-7.2-FDQ,Last week,0,0
+14,"health supplements (protein powder, probiotic tablet and drinks, chawaprash, etc.)",Packaged Processed Food,sec-7.2-FDQ,Last week,0,0
+15,"noodles (cup noodles, rice noodles, etc.)",Packaged Processed Food,sec-7.2-FDQ,Last week,0,0
+113,bread (bakery),Packaged Processed Food,sec-7.2-FDQ,Last week,0,0
+161,baby food,Packaged Processed Food,sec-7.2-FDQ,Last week,0,0
+290,"cake, pastry",Packaged Processed Food,sec-7.2-FDQ,Last week,0,0
+291,"chocolates, etc.",Packaged Processed Food,sec-7.2-FDQ,Last week,0,0
+292,"papad, bhujiya, namkeen, mixture, chanachur",Packaged Processed Food,sec-7.2-FDQ,Last week,0,0
+293,"chips, nachos, puffs, wafers, etc.",Packaged Processed Food,sec-7.2-FDQ,Last week,0,0
+294,pickles,Packaged Processed Food,sec-7.2-FDQ,Last week,0,0
+295,"sauce, jam, jelly, mayonnaise (gm)",Packaged Processed Food,sec-7.2-FDQ,Last week,0,0
+296,"other packaged processed food (poha, other ready to eat meal, etc.)",Packaged Processed Food,sec-7.2-FDQ,Last week,0,0
+299,packaged processed food sub-total,Packaged Processed Food,sec-7.2-FDQ,Last week,0,1
+71,pulses - free,Pulses,sec-5.2-FDQ,Last month,0,0
+72,gram - free,Pulses,sec-5.2-FDQ,Last month,0,0
+140,"arhar, tur",Pulses,sec-5.2-FDQ,Last month,0,0
+141,gram (split),Pulses,sec-5.2-FDQ,Last month,0,0
+142,gram (whole),Pulses,sec-5.2-FDQ,Last month,0,0
+143,moong,Pulses,sec-5.2-FDQ,Last month,0,0
+144,masur,Pulses,sec-5.2-FDQ,Last month,0,0
+145,urd,Pulses,sec-5.2-FDQ,Last month,0,0
+146,"peas, chickpeas",Pulses,sec-5.2-FDQ,Last month,0,0
+148,"other pulses (khesari, etc.)",Pulses,sec-5.2-FDQ,Last month,0,0
+150,"besan, gram products",Pulses,sec-5.2-FDQ,Last month,0,0
+152,"other pulse products (soya chunks, etc.)",Pulses,sec-5.2-FDQ,Last month,0,0
+158,pulses - PDS,Pulses,sec-5.2-FDQ,Last month,0,0
+159,pulses & pulse products - sub-total,Pulses,sec-5.2-FDQ,Last month,0,1
+76,cooked meals purchased at subsidized rate (no.),Served Processed Food,sec-7.1-FDQ,Last week,0,0
+280,cooked meals purchased (no.),Served Processed Food,sec-7.1-FDQ,Last week,0,0
+281,cooked meals received free in workplace (no.),Served Processed Food,sec-7.1-FDQ,Last week,0,0
+282,cooked meals received as assistance (no.),Served Processed Food,sec-7.1-FDQ,Last week,0,0
+283,"cooked snacks purchased (samosa, puri, paratha, momo, roll, chowmein, idli, dosa, vada, chops, pakoras, pav-bhaji, vada-pao, etc.)",Served Processed Food,sec-7.1-FDQ,Last week,0,0
+284,other served processed food,Served Processed Food,sec-7.1-FDQ,Last week,0,0
+289,served processed food sub-total,Served Processed Food,sec-7.1-FDQ,Last week,0,1
+250,ginger (gm),Spices,sec-6.7-FDQ,Last week,0,0
+251,garlic (gm),Spices,sec-6.7-FDQ,Last week,0,0
+252,cumin (jeera (gm)),Spices,sec-6.7-FDQ,Last week,0,0
+253,coriander (dhania (gm)),Spices,sec-6.7-FDQ,Last week,0,0
+254,turmeric (gm),Spices,sec-6.7-FDQ,Last week,0,0
+255,black pepper (gm),Spices,sec-6.7-FDQ,Last week,0,0
+256,dry chillies (gm),Spices,sec-6.7-FDQ,Last week,0,0
+257,tamarind (gm),Spices,sec-6.7-FDQ,Last week,0,0
+258,curry powder (gm),Spices,sec-6.7-FDQ,Last week,0,0
+260,oilseeds (gm),Spices,sec-6.7-FDQ,Last week,0,0
+261,other spices (gm),Spices,sec-6.7-FDQ,Last week,0,0
+263,poppy seeds (gm),Spices,sec-6.7-FDQ,Last week,0,0
+269,spices sub-total,Spices,sec-6.7-FDQ,Last week,0,1
+73,salt - free,Sugar & Salt,sec-5.3-FDQ,Last month,0,0
+74,sugar - free,Sugar & Salt,sec-5.3-FDQ,Last month,0,0
+170,salt - other sources,Sugar & Salt,sec-5.3-FDQ,Last month,0,0
+171,sugar - PDS,Sugar & Salt,sec-5.3-FDQ,Last month,0,0
+172,sugar - other sources,Sugar & Salt,sec-5.3-FDQ,Last month,0,0
+173,jaggery (gur),Sugar & Salt,sec-5.3-FDQ,Last month,0,0
+174,"candy, misri",Sugar & Salt,sec-5.3-FDQ,Last month,0,0
+175,honey,Sugar & Salt,sec-5.3-FDQ,Last month,0,0
+178,salt - PDS,Sugar & Salt,sec-5.3-FDQ,Last month,0,0
+179,salt & sugar - sub-total,Sugar & Salt,sec-5.3-FDQ,Last month,0,1
+200,potato,Vegetables,sec-6.2-FDQ,Last week,0,0
+201,onion,Vegetables,sec-6.2-FDQ,Last week,0,0
+202,tomato,Vegetables,sec-6.2-FDQ,Last week,0,0
+203,brinjal,Vegetables,sec-6.2-FDQ,Last week,0,0
+204,radish,Vegetables,sec-6.2-FDQ,Last week,0,0
+205,carrot,Vegetables,sec-6.2-FDQ,Last week,0,0
+206,palak/other leafy vegetables,Vegetables,sec-6.2-FDQ,Last week,0,0
+207,green chillies,Vegetables,sec-6.2-FDQ,Last week,0,0
+208,lady's finger,Vegetables,sec-6.2-FDQ,Last week,0,0
+210,"parwal/patal, kundru",Vegetables,sec-6.2-FDQ,Last week,0,0
+211,cauliflower,Vegetables,sec-6.2-FDQ,Last week,0,0
+212,cabbage,Vegetables,sec-6.2-FDQ,Last week,0,0
+213,"gourd, pumpkin",Vegetables,sec-6.2-FDQ,Last week,0,0
+214,peas,Vegetables,sec-6.2-FDQ,Last week,0,0
+215,"beans, barbati",Vegetables,sec-6.2-FDQ,Last week,0,0
+216,lemon (no.),Vegetables,sec-6.2-FDQ,Last week,0,0
+217,other vegetables,Vegetables,sec-6.2-FDQ,Last week,0,0
+219,vegetables sub-total,Vegetables,sec-6.2-FDQ,Last week,0,1
