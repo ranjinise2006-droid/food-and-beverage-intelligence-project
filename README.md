@@ -11,7 +11,7 @@ An Excel, MySQL, and Power BI portfolio project built from genuine HCES 2023-24 
 
 ## Repository contents
 
-- `05_final_csv_project/data/` — cleaned CSV tables (fact and dimension tables)
+- `05_final_csv_project/data/` — cleaned CSV tables (fact and dimension tables; the fact table is split into `fact_consumption_part1.csv`, `part2`, and `part3` for upload size, each with the same header)
 - `03_mysql/` — MySQL schema, data loading, and analysis queries
 - `05_documentation/` — KPI definitions and documentation pack
 - `05_final_csv_project/CSV_FINAL_validation_report.md` — data validation report
